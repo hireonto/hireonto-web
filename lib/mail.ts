@@ -81,7 +81,12 @@ function readSmtpConfig(): MailConfig {
   if (missing.length) throw new MailConfigError(missing)
 
   const secureEnv = process.env.SMTP_SECURE?.trim().toLowerCase()
-  const secure = secureEnv ? secureEnv === 'true' : port === 465
+  // Port 465 is implicit TLS: a plaintext connection there just hangs until GREETING_TIMEOUT,
+  // so SMTP_SECURE=false is never valid on 465 and is ignored.
+  if (port === 465 && secureEnv && secureEnv !== 'true') {
+    console.warn(`[mail] SMTP_SECURE=${secureEnv} ignored on port 465 (implicit TLS); using secure=true`)
+  }
+  const secure = port === 465 ? true : secureEnv === 'true'
 
   return { kind: 'smtp', host: host!, port, secure, user, pass, from }
 }

@@ -42,7 +42,7 @@ if (provider === 'resend') {
   const { default: nodemailer } = await import('nodemailer')
   const port = Number(process.env.SMTP_PORT || 587)
   const secureEnv = process.env.SMTP_SECURE?.toLowerCase()
-  const secure = secureEnv ? secureEnv === 'true' : port === 465
+  const secure = port === 465 ? true : secureEnv === 'true'
   const t = nodemailer.createTransport({
     host: process.env.SMTP_HOST, port, secure, requireTLS: !secure,
     auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASS?.replace(/\s+/g, '') },
