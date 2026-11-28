@@ -38,10 +38,26 @@ type MailConfig = {
 
 type ResendConfig = { kind: 'resend'; apiKey: string; from: string }
 
+/** Trim and drop wrapping quotes, a common copy/paste mistake in dashboard env editors. */
+function secret(v: string | undefined): string {
+  return (v ?? '').trim().replace(/^(['"])(.*)\1$/, '$2').trim()
+}
+
+/** Safe-to-log shape of a key, never the key itself, e.g. `re_…(36 chars)`. */
+function keyHint(k: string): string {
+  return k ? `${k.slice(0, 3)}…(${k.length} chars)` : '(empty)'
+}
+
+/** smtp.resend.com uses the API key as SMTP password, so it can go over HTTPS instead. */
+function resendKeyFromSmtp(): string {
+  const host = process.env.SMTP_HOST?.trim().toLowerCase()
+  return host === 'smtp.resend.com' ? secret(process.env.SMTP_PASS) : ''
+}
+
 function provider(): 'resend' | 'smtp' | null {
   const p = process.env.EMAIL_PROVIDER?.trim().toLowerCase()
   if (p === 'resend' || p === 'smtp') return p
-  if (process.env.RESEND_API_KEY?.trim()) return 'resend'
+  if (secret(process.env.RESEND_API_KEY) || resendKeyFromSmtp()) return 'resend'
   if (process.env.SMTP_HOST?.trim()) return 'smtp'
   return null
 }
@@ -54,7 +70,7 @@ function readConfig(): MailConfig | ResendConfig | null {
 }
 
 function readResendConfig(): ResendConfig {
-  const apiKey = process.env.RESEND_API_KEY?.trim() ?? ''
+  const apiKey = secret(process.env.RESEND_API_KEY) || resendKeyFromSmtp()
   const from = process.env.EMAIL_FROM?.trim() ?? ''
   const missing: string[] = []
   if (!apiKey) missing.push('RESEND_API_KEY')
@@ -69,7 +85,7 @@ function readSmtpConfig(): MailConfig {
   const port = Number(process.env.SMTP_PORT?.trim() || 587)
   const user = process.env.SMTP_USER?.trim() || undefined
   // App passwords are often copied with spaces (e.g. Gmail "abcd efgh ..."), strip them.
-  const pass = process.env.SMTP_PASS?.replace(/\s+/g, '') || undefined
+  const pass = secret(process.env.SMTP_PASS).replace(/\s+/g, '') || undefined
   const from = process.env.EMAIL_FROM?.trim() || (user ? `${site.name} <${user}>` : '')
 
   const missing: string[] = []
@@ -131,7 +147,13 @@ async function sendViaResend(cfg: ResendConfig, msg: Message): Promise<void> {
   })
   if (!res.ok) {
     const body = (await res.json().catch(() => ({}))) as { name?: string; message?: string }
-    console.error('[mail] resend failed', { status: res.status, name: body.name, message: body.message, from: cfg.from })
+    console.error('[mail] resend failed', {
+      status: res.status,
+      name: body.name,
+      message: body.message,
+      from: cfg.from,
+      key: keyHint(cfg.apiKey),
+    })
     throw new Error(`Resend ${res.status}: ${body.message ?? res.statusText}`)
   }
 }
@@ -154,6 +176,7 @@ async function send(msg: Message): Promise<void> {
       port: cfg.port,
       secure: cfg.secure,
       user: cfg.user,
+      pass: keyHint(cfg.pass ?? ''),
       code: err.code,
       responseCode: err.responseCode,
       command: err.command,
