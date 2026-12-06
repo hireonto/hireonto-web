@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "npx next typegen && npx tsc --noEmit --incremental false",
+    "npx eslint app components lib"
+  ],
+  "docPaths": [
+    "docs/",
+    "phases/",
+    "design/"
+  ]
+}
