@@ -77,10 +77,14 @@ export const menus = [
     label: 'Resources',
     items: [
       { href: '/how-it-works', label: 'How it works', desc: 'The hiring flow in 6 steps' },
+      { href: '/blog', label: 'Blog', desc: 'Guides for teams hiring with AI' },
+      { href: '/ai-interview-software-pricing', label: 'AI interview pricing guide', desc: 'Cost models, explained' },
+      { href: '/compare/hirevue-alternative', label: 'HireVue alternative', desc: 'Published pricing, compared' },
+      { href: '/compare/paradox-alternative', label: 'Paradox alternative', desc: 'Conversations vs voice interviews' },
+      { href: '/compare/ribbon-alternative', label: 'Ribbon alternative', desc: 'Minutes vs interviews compared' },
       { href: '/security', label: 'Security', desc: 'Tenant isolation, audit logs, retention' },
       { href: '/faq', label: 'FAQ', desc: 'Answers to common questions' },
       { href: '/about', label: 'About', desc: 'Why we built HireOnto' },
-      { href: '/compare/hirevue-alternative', label: 'HireVue alternative', desc: 'Published pricing, compared' },
     ],
   },
 ] as const
