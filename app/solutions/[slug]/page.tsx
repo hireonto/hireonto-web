@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params
   const s = getSolution(slug)
   if (!s) return {}
-  return pageMeta({ title: s.metaTitle, description: s.description, path: `/solutions/${s.slug}`, keywords: s.keywords })
+  return pageMeta({ title: s.metaTitle, description: s.metaDescription, path: `/solutions/${s.slug}`, keywords: s.keywords })
 }
 
 export default function SolutionPage({ params }: { params: Promise<{ slug: string }> }) {

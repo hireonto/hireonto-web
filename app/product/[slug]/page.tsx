@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params
   const p = getProduct(slug)
   if (!p) return {}
-  return pageMeta({ title: p.metaTitle, description: p.description, path: `/product/${p.slug}`, keywords: p.keywords })
+  return pageMeta({ title: p.metaTitle, description: p.metaDescription, path: `/product/${p.slug}`, keywords: p.keywords })
 }
 
 export default function ProductPage({ params }: { params: Promise<{ slug: string }> }) {

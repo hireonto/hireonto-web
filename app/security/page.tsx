@@ -4,9 +4,8 @@ import { LinkButton, Section } from '@/components/ui'
 import { pageMeta } from '@/lib/seo'
 
 export const metadata: Metadata = pageMeta({
-  title: 'Security & trust',
-  description:
-    'HireOnto security: tenant isolation, JWT auth, interview proctoring, audit logs, retention controls, and verified demo requests.',
+  title: 'Security & Trust',
+  description: 'Tenant isolation, audit trails, candidate data controls and interview integrity monitoring for hiring data.',
   path: '/security',
 })
 

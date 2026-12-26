@@ -4,9 +4,8 @@ import { FadeIn } from '@/components/motion'
 import { pageMeta } from '@/lib/seo'
 
 export const metadata: Metadata = pageMeta({
-  title: 'Book a demo',
-  description:
-    'Request a HireOnto demo with verified work email only. OTP verification stops spam and form abuse.',
+  title: 'Book an AI Hiring Platform Demo',
+  description: 'See Onric screening and Tovia AI voice interviews on one of your live roles. Book a HireOnto demo with a work email.',
   path: '/demo',
 })
 

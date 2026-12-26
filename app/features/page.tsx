@@ -8,9 +8,8 @@ import { features, pipelineSteps } from '@/lib/content'
 import { pageMeta } from '@/lib/seo'
 
 export const metadata: Metadata = pageMeta({
-  title: 'Platform & features',
-  description:
-    'AI resume shortlist, voice and video interviews, AI coding assessments, call scheduling, proctoring, and manual recruiter workflows in one hiring pipeline.',
+  title: 'AI Hiring Platform Features',
+  description: 'Resume screening, AI voice interviews, coding rounds, proctoring, scheduling and analytics in one AI hiring platform.',
   path: '/features',
   keywords: ['AI hiring', 'interview platform', 'resume shortlist', 'AI coding interview', 'proctoring'],
 })

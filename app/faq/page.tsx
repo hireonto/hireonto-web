@@ -6,8 +6,8 @@ import { faqItems } from '@/lib/content'
 import { pageMeta } from '@/lib/seo'
 
 export const metadata: Metadata = pageMeta({
-  title: 'FAQ',
-  description: 'Frequently asked questions about HireOnto AI hiring pipeline, demos, security, and manual workflows.',
+  title: 'HireOnto FAQ: AI Hiring, Pricing & Security',
+  description: 'Answers on AI screening, voice interviews, proctoring, pricing and how recruiters stay in control with HireOnto.',
   path: '/faq',
 })
 

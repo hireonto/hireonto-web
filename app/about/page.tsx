@@ -4,8 +4,8 @@ import { LinkButton, Section } from '@/components/ui'
 import { pageMeta } from '@/lib/seo'
 
 export const metadata: Metadata = pageMeta({
-  title: 'About',
-  description: 'About HireOnto — AI hiring pipeline software for shortlisting, interviews, scheduling, and secure decisions.',
+  title: 'About HireOnto — AI Hiring Infrastructure',
+  description: 'HireOnto builds AI agents for resume screening and voice interviews while recruiters keep final hiring decisions.',
   path: '/about',
 })
 

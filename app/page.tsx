@@ -12,18 +12,19 @@ import { CandidateJourney } from '@/components/stripe/journey'
 import { CountUp, Reveal } from '@/components/stripe/reveal'
 import { SolutionsTabs } from '@/components/stripe/solutions-tabs'
 import { AnalyticsWidget, CalendarWidget, EvalWidget, ProctorWidget, ScreeningWidget, ToviaCallWidget } from '@/components/stripe/widgets'
+import { SoftwareJsonLd } from '@/components/json-ld'
 import { LinkButton } from '@/components/ui'
 import { pageMeta } from '@/lib/seo'
-import { site } from '@/lib/site'
 
 export const metadata: Metadata = {
   ...pageMeta({
-    title: 'AI hiring platform — screening, AI interviews & evaluation',
-    description: site.description,
+    title: 'AI Hiring Platform: Screening & Voice Interviews',
+    description:
+      'HireOnto screens resumes, shortlists candidates and runs 24/7 AI voice interviews with explainable reports. Published pricing from $499/mo. Book a demo.',
     path: '',
     keywords: ['AI hiring platform', 'AI interview software', 'AI resume screening', 'recruitment automation', 'AI recruiter agent'],
   }),
-  title: { absolute: `${site.name} — Hiring infrastructure with AI agents for screening, interviews and evaluation` },
+  title: { absolute: 'AI Hiring Platform: Screening & Voice Interviews | HireOnto' },
 }
 
 const integrations = ['Google Calendar', 'Google Meet', 'Microsoft Teams', 'Email invites', 'Phone calls', 'Voice & video', 'Any web browser']
@@ -58,6 +59,7 @@ function BentoCard({ title, href, children, className, tone = 'gray' }: { title:
 export default function HomePage() {
   return (
     <>
+      <SoftwareJsonLd />
       {/* ───────── Hero ───────── */}
       <section className="relative overflow-hidden">
         <div className="pointer-events-none absolute inset-x-0 -top-32 h-[640px] origin-top-left -skew-y-[8deg] overflow-hidden md:h-[720px]" aria-hidden>

@@ -12,6 +12,7 @@ export type ProductPage = {
   title: string
   description: string
   metaTitle: string
+  metaDescription: string
   keywords: string[]
   highlights: Highlight[]
   storyIds: string[]
@@ -28,7 +29,9 @@ export const products: ProductPage[] = [
     title: 'First-round interviews that run themselves',
     description:
       'Tovia, the HireOnto AI interviewer, runs live voice or chat interviews 24/7, adapts follow-up questions to each answer, and hands your team a full transcript and evaluation.',
-    metaTitle: 'AI voice interviews with Tovia',
+    metaTitle: 'AI Voice Interview Software — Tovia',
+    metaDescription:
+      'Tovia runs live AI voice interviews 24/7 with adaptive follow-ups, integrity monitoring and explainable rubric reports.',
     keywords: ['AI interview', 'AI voice interview', 'automated first round interview', 'AI interviewer', 'async video interview'],
     highlights: [
       { title: 'Natural voice conversation', body: 'Candidates speak with Tovia over a low-latency WebRTC call. If voice is off, the same interview continues in chat.' },
@@ -54,7 +57,9 @@ export const products: ProductPage[] = [
     title: 'From a pile of resumes to a ranked shortlist',
     description:
       'Upload resumes in bulk and HireOnto parses each one, scores it 0–100 against the job description, explains the score, and auto-shortlists everyone above your threshold.',
-    metaTitle: 'AI resume screening and shortlisting',
+    metaTitle: 'AI Resume Screening Software — Onric',
+    metaDescription:
+      'Onric parses every resume, scores fit 0–100 with written reasoning, flags duplicates and auto-shortlists above your threshold.',
     keywords: ['AI resume screening', 'resume parser', 'candidate shortlisting software', 'ATS score', 'resume ranking'],
     highlights: [
       { title: 'Bulk upload & async parsing', body: 'Drop in a batch of PDFs. Parsing runs in the background and each candidate becomes a structured profile.' },
@@ -80,7 +85,9 @@ export const products: ProductPage[] = [
     title: 'Trust every interview result',
     description:
       'HireOnto watches for integrity signals during AI interviews — face presence, tab and focus changes, muted microphones — and turns them into a clear timeline and strike policy.',
-    metaTitle: 'Interview proctoring and integrity monitoring',
+    metaTitle: 'AI Interview Proctoring & Integrity Monitoring',
+    metaDescription:
+      'Face presence, tab switches and mic events on one integrity timeline for every AI interview.',
     keywords: ['interview proctoring', 'online interview cheating detection', 'remote proctoring software', 'interview integrity'],
     highlights: [
       { title: 'Face detection', body: 'The candidate camera is checked throughout the session; missing or extra faces are logged as events.' },
@@ -105,7 +112,9 @@ export const products: ProductPage[] = [
     title: 'An explainable report for every candidate',
     description:
       'When an interview ends, HireOnto produces a scored evaluation with rubric breakdown, written reasoning, strengths and concerns — then your team reviews, invites guest reviewers and decides.',
-    metaTitle: 'AI interview evaluation and scorecards',
+    metaTitle: 'Explainable AI Candidate Evaluation & Scorecards',
+    metaDescription:
+      'Rubric scores with written reasoning, strengths and concerns for every candidate — evidence your team can defend.',
     keywords: ['interview scorecard', 'AI candidate evaluation', 'interview feedback software', 'hiring decision'],
     highlights: [
       { title: 'Overall score + rubric', body: 'Role fit, communication, technical depth, ownership and problem solving — each scored and visible at a glance.' },
@@ -130,7 +139,9 @@ export const products: ProductPage[] = [
     title: 'No more scheduling back-and-forth',
     description:
       'Send AI interview invites in one click, let candidates finish on their own time, and book human rounds with calendar sync and an outbound call-to-schedule bot.',
-    metaTitle: 'Interview scheduling and candidate invites',
+    metaTitle: 'AI Interview Scheduling Software',
+    metaDescription:
+      'Onric invites shortlisted candidates, phones them to book human rounds, and syncs Google Calendar and Microsoft Teams.',
     keywords: ['interview scheduling software', 'candidate invite', 'Google Calendar interview scheduling', 'Microsoft Teams interview'],
     highlights: [
       { title: 'One-click invites', body: 'Invite one or many shortlisted candidates. Each gets a private link and temporary password by email.' },
@@ -154,7 +165,9 @@ export const products: ProductPage[] = [
     title: 'See what is working across every role',
     description:
       'Funnel health, completion rates, per-job performance, integrity risk and recruiter activity — the hiring metrics leaders ask for, live and without spreadsheets.',
-    metaTitle: 'Recruitment analytics and hiring funnel reports',
+    metaTitle: 'Hiring Analytics & Funnel Reports',
+    metaDescription:
+      'See where every role stands: applicants, shortlists, interviews, integrity risk and decisions in one dashboard.',
     keywords: ['recruitment analytics', 'hiring funnel', 'recruiting metrics', 'interview completion rate'],
     highlights: [
       { title: 'Pipeline funnel', body: 'Parsed, shortlisted, invited, interviewing, interviewed and hired — per job or across all jobs.' },

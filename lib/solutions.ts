@@ -8,6 +8,7 @@ export type SolutionPage = {
   title: string
   description: string
   metaTitle: string
+  metaDescription: string
   keywords: string[]
   challenges: string[]
   how: Highlight[]
@@ -24,7 +25,9 @@ export const solutions: SolutionPage[] = [
     title: 'Hire engineers on evidence, not resumes alone',
     description:
       'Screen developer resumes against the stack you need, run AI voice and live coding rounds, and give your engineering panel an explainable report before they spend an hour on a call.',
-    metaTitle: 'AI technical interviews for engineering hiring',
+    metaTitle: 'AI Technical Interview Software with Coding Rounds',
+    metaDescription:
+      'AI voice interviews plus proctored coding rounds for engineering roles, with rubric evaluations your panel can trust.',
     keywords: ['technical interview platform', 'AI coding interview', 'developer hiring', 'engineering recruitment software'],
     challenges: [
       'Engineers lose hours to first-round interviews that end in a no.',
@@ -48,7 +51,9 @@ export const solutions: SolutionPage[] = [
     title: 'Screen thousands without adding recruiters',
     description:
       'Bulk-upload resumes, auto-shortlist by fit, and let every qualified candidate take a self-paced AI interview the same day — your team only reviews the best.',
-    metaTitle: 'High-volume hiring automation',
+    metaTitle: 'AI Voice Interviews for High-Volume Hiring',
+    metaDescription:
+      'Screen thousands of applicants with AI resume scoring and 24/7 voice interviews. Consistent rubrics, human final decisions.',
     keywords: ['high volume hiring', 'bulk hiring software', 'mass recruitment', 'automated candidate screening'],
     challenges: [
       'Hundreds of applicants per role and too few recruiters to call them.',
@@ -72,7 +77,9 @@ export const solutions: SolutionPage[] = [
     title: 'Interview an entire graduating class — fairly',
     description:
       'Give every student the same structured AI interview, on their schedule, with proctoring that keeps results trustworthy — then shortlist for final rounds in hours, not weeks.',
-    metaTitle: 'Campus recruitment with AI interviews',
+    metaTitle: 'AI Screening Software for Campus Hiring',
+    metaDescription:
+      'Screen campus applicants at scale with AI resume scoring and self-paced voice interviews students can take anytime.',
     keywords: ['campus hiring software', 'campus recruitment', 'fresher hiring', 'graduate recruitment'],
     challenges: [
       'Campus drives compress hundreds of interviews into a few days.',
@@ -96,7 +103,9 @@ export const solutions: SolutionPage[] = [
     title: 'Send clients pre-interviewed candidates',
     description:
       'Run branded AI interviews for every requisition, share evaluation reports with clients through secure guest links, and fill roles faster than the competition.',
-    metaTitle: 'AI interviews for staffing agencies and recruiters',
+    metaTitle: 'AI Resume Screening & Interviews for Staffing Agencies',
+    metaDescription:
+      'Send clients pre-interviewed candidates: branded AI interviews, guest review links and explainable reports for every requisition.',
     keywords: ['staffing agency software', 'recruitment agency AI', 'candidate submission', 'agency recruiting'],
     challenges: [
       'Clients want vetted candidates, not a stack of resumes.',

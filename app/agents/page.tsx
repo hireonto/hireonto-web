@@ -13,9 +13,9 @@ import { products } from '@/lib/products'
 import { pageMeta } from '@/lib/seo'
 
 export const metadata: Metadata = pageMeta({
-  title: 'Meet Onric & Tovia — AI hiring agents',
+  title: 'Onric & Tovia: AI Hiring Agents',
   description:
-    'Onric screens resumes, shortlists and schedules. Tovia runs live AI voice interviews and writes explainable evaluations. Meet the two HireOnto agents that automate hiring while your team decides.',
+    'Meet Onric, the AI resume-screening agent, and Tovia, the 24/7 AI voice interviewer. Explainable reports, human final decisions.',
   path: '/agents',
   keywords: ['AI hiring agent', 'AI recruiter', 'AI interviewer', 'recruiting automation agent', 'Onric', 'Tovia'],
 })
