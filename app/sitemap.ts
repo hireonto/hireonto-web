@@ -13,13 +13,14 @@ const core: { path: string; priority: number; freq: 'weekly' | 'monthly' | 'year
   { path: '/security', priority: 0.7, freq: 'monthly' },
   { path: '/faq', priority: 0.7, freq: 'monthly' },
   { path: '/about', priority: 0.6, freq: 'monthly' },
+  { path: '/compare/hirevue-alternative', priority: 0.8, freq: 'monthly' },
   { path: '/privacy', priority: 0.3, freq: 'yearly' },
   { path: '/terms', priority: 0.3, freq: 'yearly' },
   { path: '/cookies', priority: 0.3, freq: 'yearly' },
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = '2026-11-14'
+  const lastModified = '2026-12-26'
   const pages = [
     ...core,
     ...products.map((p) => ({ path: `/product/${p.slug}`, priority: 0.8, freq: 'monthly' as const })),

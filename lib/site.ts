@@ -1,14 +1,41 @@
 import { products } from './products'
 import { solutions } from './solutions'
 
+/**
+ * Canonical site origin. Production must always be https://hireonto.com so
+ * sitemap, robots, canonicals, OG URLs and JSON-LD never emit http:// URLs
+ * (a misconfigured NEXT_PUBLIC_SITE_URL previously did exactly that).
+ * Localhost stays http for local development.
+ */
+function resolveSiteUrl(): string {
+  const raw =
+    process.env.NEXT_PUBLIC_SITE_URL ??
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : process.env.NODE_ENV === 'production'
+        ? 'https://hireonto.com'
+        : 'http://localhost:3002')
+  try {
+    const url = new URL(raw)
+    const isLocal = url.hostname === 'localhost' || url.hostname === '127.0.0.1'
+    if (!isLocal) {
+      url.protocol = 'https:'
+      // Canonical host is the apex domain, not www.
+      if (url.hostname === 'www.hireonto.com') url.hostname = 'hireonto.com'
+      url.port = ''
+    }
+    return url.origin
+  } catch {
+    return 'https://hireonto.com'
+  }
+}
+
 export const site = {
   name: 'HireOnto',
   tagline: 'AI hiring platform — screen, interview and decide with confidence',
   description:
     'HireOnto is an end-to-end AI hiring platform: resume screening, AI voice interviews, coding rounds, proctoring, explainable evaluations and scheduling — with your recruiters in control.',
-  url:
-    process.env.NEXT_PUBLIC_SITE_URL ??
-    (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : 'http://localhost:3002'),
+  url: resolveSiteUrl(),
   /** Recruiter app login page (all "Sign in" links point here). */
   loginUrl: process.env.NEXT_PUBLIC_LOGIN_URL ?? 'https://app.hireonto.com/login',
   /** Public contact address shown on legal pages. */
@@ -53,6 +80,7 @@ export const menus = [
       { href: '/security', label: 'Security', desc: 'Tenant isolation, audit logs, retention' },
       { href: '/faq', label: 'FAQ', desc: 'Answers to common questions' },
       { href: '/about', label: 'About', desc: 'Why we built HireOnto' },
+      { href: '/compare/hirevue-alternative', label: 'HireVue alternative', desc: 'Published pricing, compared' },
     ],
   },
 ] as const

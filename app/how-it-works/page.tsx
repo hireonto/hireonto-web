@@ -8,9 +8,9 @@ import { productStories } from '@/lib/product-tour'
 import { pageMeta } from '@/lib/seo'
 
 export const metadata: Metadata = pageMeta({
-  title: 'How HireOnto works — AI hiring in 6 steps',
+  title: 'How AI Candidate Screening Works',
   description:
-    'Create a job, upload resumes, let AI shortlist, send one-click AI interviews, review explainable evaluations and decide. See the full HireOnto hiring flow step by step.',
+    'From job post to shortlist in six steps: AI resume scoring, voice interviews, explainable evaluation and human decisions.',
   path: '/how-it-works',
   keywords: ['how AI hiring works', 'AI interview process', 'automated hiring workflow', 'recruitment process automation'],
 })

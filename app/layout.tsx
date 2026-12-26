@@ -3,7 +3,7 @@ import { Geist, Geist_Mono } from 'next/font/google'
 import { Footer } from '@/components/footer'
 import { Header } from '@/components/header'
 import { PageBackdrop } from '@/components/page-backdrop'
-import { OrganizationJsonLd, SoftwareJsonLd } from '@/components/json-ld'
+import { OrganizationJsonLd } from '@/components/json-ld'
 import { site } from '@/lib/site'
 import './globals.css'
 
@@ -43,7 +43,6 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
       <body className="min-h-full flex flex-col antialiased">
         <PageBackdrop />
         <OrganizationJsonLd />
-        <SoftwareJsonLd />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

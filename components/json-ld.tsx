@@ -6,7 +6,10 @@ export function OrganizationJsonLd() {
     '@type': 'Organization',
     name: site.name,
     url: site.url,
+    logo: `${site.url}/brand/logo.svg`,
     description: site.description,
+    founder: { '@type': 'Person', name: 'Shivam Sharma' },
+    email: 'shivam@hireonto.com',
     sameAs: [],
   }
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
@@ -19,7 +22,23 @@ export function SoftwareJsonLd() {
     name: site.name,
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web',
-    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Contact for pricing' },
+    url: site.url,
+    offers: [
+      {
+        '@type': 'Offer',
+        name: 'Growth',
+        price: '499',
+        priceCurrency: 'USD',
+        description: '2 active jobs, 500 AI interview minutes, resume parse + shortlist, standard proctoring, email support. Per month.',
+      },
+      {
+        '@type': 'Offer',
+        name: 'Scale',
+        price: '1499',
+        priceCurrency: 'USD',
+        description: 'Unlimited jobs, 3,000 AI interview minutes, multi-round pipelines, AI coding + integrity timeline, calendar and call campaigns, priority support. Per month.',
+      },
+    ],
     description: site.description,
   }
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
