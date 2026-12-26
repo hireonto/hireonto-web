@@ -6,6 +6,9 @@ export function pageMeta(opts: {
   description: string
   path: string
   keywords?: string[]
+  type?: 'website' | 'article'
+  publishedTime?: string
+  authors?: string[]
 }): Metadata {
   // Root layout's title template appends "| HireOnto"; social titles carry it explicitly.
   const title = `${opts.title} | ${site.name}`
@@ -20,8 +23,11 @@ export function pageMeta(opts: {
       description: opts.description,
       url,
       siteName: site.name,
-      type: 'website',
+      type: opts.type ?? 'website',
       locale: 'en_US',
+      ...(opts.type === 'article'
+        ? { publishedTime: opts.publishedTime, modifiedTime: opts.publishedTime, authors: opts.authors }
+        : {}),
     },
     twitter: {
       card: 'summary_large_image',

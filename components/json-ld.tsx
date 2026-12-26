@@ -66,6 +66,32 @@ export function BreadcrumbJsonLd({ items }: { items: { name: string; path: strin
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
 }
 
+export function ArticleJsonLd({
+  title,
+  description,
+  path,
+  datePublished,
+}: {
+  title: string
+  description: string
+  path: string
+  datePublished: string
+}) {
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title,
+    description,
+    url: `${site.url}${path}`,
+    mainEntityOfPage: `${site.url}${path}`,
+    datePublished,
+    dateModified: datePublished,
+    author: { '@type': 'Person', name: 'Shivam Sharma', jobTitle: 'Founder', worksFor: { '@type': 'Organization', name: site.name } },
+    publisher: { '@type': 'Organization', name: site.name, url: site.url },
+  }
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
+}
+
 export function HowToJsonLd({ name, steps }: { name: string; steps: { name: string; text: string }[] }) {
   const data = {
     '@context': 'https://schema.org',
