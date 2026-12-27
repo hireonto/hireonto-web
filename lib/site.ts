@@ -79,6 +79,8 @@ export const menus = [
       { href: '/how-it-works', label: 'How it works', desc: 'The hiring flow in 6 steps' },
       { href: '/blog', label: 'Blog', desc: 'Guides for teams hiring with AI' },
       { href: '/ai-interview-software-pricing', label: 'AI interview pricing guide', desc: 'Cost models, explained' },
+      { href: '/ai-resume-screening-software', label: 'AI resume screening software', desc: 'Fit scores with reasoning' },
+      { href: '/automated-candidate-screening', label: 'Automated candidate screening', desc: 'Screening plus voice interviews' },
       { href: '/compare/hirevue-alternative', label: 'HireVue alternative', desc: 'Published pricing, compared' },
       { href: '/compare/paradox-alternative', label: 'Paradox alternative', desc: 'Conversations vs voice interviews' },
       { href: '/compare/ribbon-alternative', label: 'Ribbon alternative', desc: 'Minutes vs interviews compared' },
