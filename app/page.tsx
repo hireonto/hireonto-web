@@ -294,6 +294,27 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ───────── Founder ───────── */}
+      <section className="border-t border-stripe-border py-16 md:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6">
+          <Reveal>
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#635bff]">Founder</p>
+            <h2 className="mt-3 text-2xl font-semibold tracking-[-0.02em] text-ink md:text-3xl">
+              Founded by Shivam Sharma
+            </h2>
+            <p className="mt-3 max-w-2xl leading-relaxed text-muted">
+              Shivam Sharma founded HireOnto to build an AI hiring platform — Onric for resume screening, Tovia for AI
+              voice interviews — with human recruiters keeping the final decision. Based in India, he leads product
+              and engineering. Reach him at{' '}
+              <a href="mailto:shivam@hireonto.com" className="font-medium text-ink underline underline-offset-4">
+                shivam@hireonto.com
+              </a>
+              .
+            </p>
+          </Reveal>
+        </div>
+      </section>
+
       {/* ───────── Final CTA ───────── */}
       <section className="py-24 md:py-32">
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[1.3fr_1fr_1fr]">

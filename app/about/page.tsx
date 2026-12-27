@@ -39,6 +39,25 @@ export default function AboutPage() {
           Meet the team on a demo
         </LinkButton>
       </Section>
+      <Section eyebrow="Founder" title="Founded by Shivam Sharma">
+        <FadeIn>
+          <div className="max-w-3xl space-y-4 text-muted leading-relaxed">
+            <p>
+              HireOnto was founded by <strong className="text-white">Shivam Sharma</strong>, who is building an AI
+              hiring platform that combines Onric, an agent for resume screening and shortlisting, with Tovia, an AI
+              interviewer that runs live voice interviews — while human recruiters keep the final hiring decision.
+            </p>
+            <p>
+              Shivam is based in India and leads HireOnto&apos;s product and engineering. For partnerships, pilots, or
+              press, reach him at{' '}
+              <a href="mailto:shivam@hireonto.com" className="font-medium text-ink underline underline-offset-4">
+                shivam@hireonto.com
+              </a>
+              .
+            </p>
+          </div>
+        </FadeIn>
+      </Section>
     </>
   )
 }
