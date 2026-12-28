@@ -21,6 +21,122 @@ const l = (text: string, href: string): RichSegment => ({ text, href })
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'ai-interview-questions-structured-ai-interviews',
+    title: 'AI Interview Questions: How Structured AI Interviews Work',
+    metaTitle: 'AI Interview Questions: How Structured AI Interviews Work',
+    description:
+      'What good AI interview questions look like, how structured AI interviews combine core questions with adaptive follow-ups, and how rubric scoring keeps human decisions in charge.',
+    keywords: ['AI interview questions', 'structured AI interviews', 'how AI interviews work', 'AI interview question examples'],
+    category: 'Structured interviewing',
+    datePublished: '2026-12-28',
+    dateLabel: '28 December 2026',
+    readingTime: '5 min read',
+    intro: [
+      [
+        'Search for “AI interview questions” and you will find two very different things: lists of questions candidates might be asked, and a harder question for hiring teams — what should an AI interviewer actually ask, and how should the answers be judged? The second question matters more. A list of clever questions produces very little hiring signal if every candidate gets a different conversation and nobody can explain why one person advanced and another did not.',
+      ],
+      [
+        'A structured AI interview solves that by fixing the parts that should be comparable — the core questions, the competencies they map to and the scoring rubric — while letting follow-up questions adapt to what each candidate actually says. This article explains how that structure works, what good AI interview questions look like in practice, and where human judgement must stay in charge.',
+      ],
+    ],
+    sections: [
+      {
+        heading: 'What “structured” means in an AI interview',
+        paragraphs: [
+          [
+            'Structure is not a script read word for word. In a structured interview, every candidate for a role faces the same core questions, tied to the same job requirements, and is scored against the same rubric. What varies is the follow-up: when an answer is vague, the interviewer probes for specifics; when a candidate claims deep experience, the interviewer asks them to walk through a real example. Fixed core, adaptive follow-up: comparable answers, without a robotic conversation.',
+          ],
+          [
+            'In HireOnto, ',
+            l('Tovia, the AI voice interviewer', '/product/ai-interviews'),
+            ', builds the round from the job description and your round settings, then asks adaptive follow-ups based on each answer rather than reading a fixed list. Candidates interview 24/7 in a self-paced window, always knowing they are speaking with an AI, and if a microphone is unavailable the same interview continues in chat with the same evaluation.',
+          ],
+        ],
+      },
+      {
+        heading: 'The anatomy of a good AI interview question',
+        paragraphs: [
+          [
+            'Good interview questions share three traits. They are anchored to a requirement in the job description, so the answer tells you something about the actual role. They invite evidence rather than opinion — “walk me through a time you…” beats “are you good at…?”. And they have a follow-up path: a strong first answer should trigger a harder probe, and a weak one should trigger a clarifying question before it is scored.',
+          ],
+          [
+            'That is also why generic question banks disappoint. “Tell me about yourself” and “what is your greatest weakness?” produce rehearsed answers that are hard to score and harder to defend. Questions derived from the role — the systems the person will use, the decisions they will own, the failures they will have to handle — produce answers that separate candidates who have done the work from candidates who can describe it.',
+          ],
+        ],
+        bullets: [
+          'Role-fit: “Which parts of this job description match work you have already owned, and which would be new for you?”',
+          'Depth: “Walk me through the hardest problem you solved in your last role — what did you try first, and what changed your approach?”',
+          'Communication: “Explain a technical or complex decision you made to someone outside your team. How did you check they understood?”',
+          'Problem-solving: “If you joined and inherited a process that was clearly broken, what would you inspect before changing anything?”',
+          'Follow-up probe: “You mentioned improving that result — what was your specific contribution, and how was the improvement measured?”',
+        ],
+      },
+      {
+        heading: 'From questions to a score a human can defend',
+        paragraphs: [
+          [
+            'Questions only create signal when the scoring is as structured as the asking. Each core question should map to a rubric dimension — for example role fit, communication, technical depth and problem-solving — with the evaluation explaining, in writing, what the candidate said that supports the score. A transcript sits behind the report, so a recruiter who doubts a score can read the exact exchange instead of trusting a number.',
+          ],
+          [
+            'The interview also works better when it is not the first filter. With ',
+            l('automated candidate screening', '/automated-candidate-screening'),
+            ', Onric screens resumes first — parsing each one, scoring candidate–role fit with written reasoning and shortlisting above a threshold you set — so interview time goes to candidates who already match the role. Tovia then interviews the shortlist, and recruiters review comparable reports. At every stage the AI recommends and humans decide: recruiters can override the shortlist or the interview outcome, and final hiring decisions stay with your team. That division of labour is set out in our guide to ',
+            l('AI hiring compliance', '/ai-hiring-compliance'),
+            '.',
+          ],
+        ],
+      },
+      {
+        heading: 'What structured AI interviews should never do',
+        paragraphs: [
+          [
+            'Three failure modes are worth naming. First, questions that drift into territory unrelated to the job — personal circumstances, or anything that proxies for a protected characteristic — create legal and ethical risk with no hiring benefit. Second, an interviewer that pretends to be human destroys candidate trust the moment it is discovered; disclosure is not optional. Third, a score with no reasoning is a black box: if nobody can explain why a candidate ranked where they did, the process cannot be audited, calibrated or defended to the candidate.',
+          ],
+          [
+            'Integrity needs the same restraint. Proctoring signals such as tab switches or a missing face are context for a human reviewer, not automatic proof of cheating. A structured process treats them that way — recorded on a timeline next to the answers, weighed by a person — rather than letting an event counter quietly reject someone.',
+          ],
+        ],
+      },
+      {
+        heading: 'Evaluating structure before you buy',
+        paragraphs: [
+          [
+            'When you evaluate AI interview software, ask vendors to show you the structure, not just the avatar: where do the questions come from, can you see and edit the rubric, does the report explain each score, and can a recruiter override the outcome? Then check what the structure costs at your volume. HireOnto publishes ',
+            l('Growth at $499/month and Scale at $1,499/month', '/ai-interview-software-pricing'),
+            ', with Enterprise custom, and our ',
+            l('HireVue alternative comparison', '/compare/hirevue-alternative'),
+            ' sets that published pricing against quote-only enterprise models. If you want to see the question flow and report for one of your own roles, ',
+            l('book a demo', '/demo'),
+            ' and judge the structure on evidence rather than a feature list.',
+          ],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What questions does an AI interviewer ask?',
+        a: 'In HireOnto, Tovia builds core questions from the job description and your round settings — covering areas such as role fit, communication, technical depth and problem-solving — then asks adaptive follow-up questions based on what each candidate actually says.',
+      },
+      {
+        q: 'What makes an AI interview structured?',
+        a: 'Every candidate for a role gets the same core questions mapped to the same rubric, so answers are comparable. Follow-up questions adapt to each answer, and the evaluation explains each score in writing with a transcript behind it.',
+      },
+      {
+        q: 'Do candidates know they are speaking with AI?',
+        a: 'Yes. Candidates are told they are speaking with an AI interviewer, complete the round in a self-paced window, and can continue in chat with the same evaluation if a microphone is unavailable.',
+      },
+      {
+        q: 'Does the AI decide who gets hired?',
+        a: 'No. Onric screens, Tovia interviews and both produce evidence and recommendations. Human recruiters retain final hiring decisions and can override the AI at every stage.',
+      },
+    ],
+    related: [
+      { href: '/product/ai-interviews', label: 'AI voice interviews', desc: 'How Tovia runs structured first rounds.' },
+      { href: '/ai-hiring-compliance', label: 'AI hiring compliance', desc: 'Disclosure, explainable scores and human final decisions.' },
+      { href: '/demo', label: 'Book a demo', desc: 'See the question flow and report for your role.' },
+    ],
+  },
+  {
     slug: 'ai-resume-screening-for-staffing-agencies',
     title: 'AI Resume Screening for Staffing Agencies: Send Clients Evidence, Not Piles',
     metaTitle: 'AI Resume Screening for Staffing Agencies',

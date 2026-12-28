@@ -25,6 +25,9 @@ export function pageMeta(opts: {
       siteName: site.name,
       type: opts.type ?? 'website',
       locale: 'en_US',
+      // Explicit: pages that define openGraph via pageMeta do not inherit the
+      // root app/opengraph-image.tsx file convention, so name it here.
+      images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: `${site.name} — AI hiring platform` }],
       ...(opts.type === 'article'
         ? { publishedTime: opts.publishedTime, modifiedTime: opts.publishedTime, authors: opts.authors }
         : {}),
@@ -33,6 +36,7 @@ export function pageMeta(opts: {
       card: 'summary_large_image',
       title,
       description: opts.description,
+      images: ['/opengraph-image'],
     },
     robots: { index: true, follow: true },
   }

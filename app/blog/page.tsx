@@ -9,9 +9,9 @@ import { pageMeta } from '@/lib/seo'
 export const metadata: Metadata = pageMeta({
   title: 'AI Hiring Blog: Screening, Voice Interviews & Proctoring',
   description:
-    'Practical guides on AI resume screening for staffing agencies, AI voice interviews for high-volume hiring, and how AI interview proctoring works.',
+    'Practical guides on AI interview questions and structured interviews, AI resume screening for staffing agencies, AI voice interviews for high-volume hiring, and how AI interview proctoring works.',
   path: '/blog',
-  keywords: ['AI hiring blog', 'AI resume screening guide', 'AI voice interview guide', 'AI interview proctoring'],
+  keywords: ['AI hiring blog', 'AI interview questions', 'AI resume screening guide', 'AI voice interview guide', 'AI interview proctoring'],
 })
 
 const crumbs = [

@@ -161,7 +161,11 @@ export default function AiInterviewSoftwarePricingPage() {
             <Link href="/product/ai-interviews" className="font-semibold text-ink underline">structured voice rounds</Link>{' '}
             with adaptive follow-ups and an explainable report, which keeps the first round focused on evidence a
             recruiter can act on. If your process needs long interviews for every applicant, price that honestly
-            against per-interview plans instead of forcing the maths.
+            against per-interview plans instead of forcing the maths. The full first-round flow is described on our{' '}
+            <Link href="/automated-candidate-screening" className="font-semibold text-ink underline">
+              automated candidate screening
+            </Link>{' '}
+            page.
           </p>
         </div>
       </Section>
