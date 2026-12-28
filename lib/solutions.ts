@@ -122,6 +122,36 @@ export const solutions: SolutionPage[] = [
     storyId: 'candidate',
     faqs: [{ q: 'Can clients review candidates without logging in?', a: 'Yes. Guest review links let client hiring managers view the evaluation and submit their assessment securely.' }],
   },
+  {
+    slug: 'rpo',
+    name: 'RPO providers',
+    icon: 'ats-pipeline',
+    title: 'Run screening for every client, from one pipeline',
+    description:
+      'Recruitment process outsourcing teams screen and interview for many client requisitions at once. HireOnto gives each role its own AI screening rubric and voice interview, with evidence your clients can review — so your recruiters spend time on judgement, not first-round calls.',
+    metaTitle: 'AI Screening & Voice Interviews for RPO Providers',
+    metaDescription:
+      'RPO software for AI resume screening and 24/7 voice interviews across client requisitions, with explainable reports and human final decisions. From $499/month.',
+    keywords: ['RPO software', 'recruitment process outsourcing software', 'AI screening for RPO', 'RPO recruiting tools'],
+    challenges: [
+      'Every client requisition needs screening, but recruiter hours do not scale with req volume.',
+      'Clients judge you on shortlist quality, yet first-round evidence is usually a resume and a note.',
+      'Consistency slips when different recruiters screen for the same client in different ways.',
+    ],
+    how: [
+      { title: 'One rubric per requisition', body: 'Onric scores every resume against the client’s job description with written reasoning, and auto-shortlists above the threshold you set per role.' },
+      { title: 'AI voice first rounds, 24/7', body: 'Tovia interviews shortlisted candidates on their schedule — across time zones — and returns a rubric evaluation for technical depth, communication and problem-solving.' },
+      { title: 'Client-ready evidence', body: 'Share fit scores, reasoning and interview reports with client hiring managers through guest review links, without giving them another login to manage.' },
+      { title: 'Humans keep the decision', body: 'Your recruiters override the AI in either direction, run manual rounds where they add value, and own every final recommendation to the client.' },
+    ],
+    productSlugs: ['resume-screening', 'ai-interviews', 'analytics'],
+    storyId: 'pipeline',
+    faqs: [
+      { q: 'Can one HireOnto workspace serve multiple RPO clients?', a: 'Each job carries its own description, screening rubric and interview, so requisitions for different clients stay separate while your team works from one pipeline. Scale at $1,499/month includes unlimited jobs; Growth at $499/month covers 2 active jobs.' },
+      { q: 'How do clients review shortlisted candidates?', a: 'Guest review links let client hiring managers view the fit score, reasoning and interview evaluation and submit their assessment securely, without an account.' },
+      { q: 'Does the AI decide who gets submitted to the client?', a: 'No. HireOnto scores, interviews and recommends; your recruiters retain overrides and final decisions on every submission.' },
+    ],
+  },
 ]
 
 export const getSolution = (slug: string) => solutions.find((s) => s.slug === slug)
