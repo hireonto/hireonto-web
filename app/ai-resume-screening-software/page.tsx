@@ -103,7 +103,9 @@ export default function AiResumeScreeningSoftwarePage() {
           <Link href="/blog/ai-resume-screening-for-staffing-agencies" className="font-semibold text-ink underline">
             AI resume screening for staffing agencies
           </Link>
-          , and high-volume teams in{' '}
+          , RPO providers in our{' '}
+          <Link href="/solutions/rpo" className="font-semibold text-ink underline">RPO solutions page</Link>, and
+          high-volume teams in{' '}
           <Link href="/solutions/high-volume-hiring" className="font-semibold text-ink underline">high-volume hiring</Link>.
           Screening is only the first half: shortlisted candidates meet{' '}
           <Link href="/product/ai-interviews" className="font-semibold text-ink underline">Tovia, the AI voice interviewer</Link>,

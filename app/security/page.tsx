@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { FadeIn } from '@/components/motion'
 import { LinkButton, Section } from '@/components/ui'
 import { pageMeta } from '@/lib/seo'
@@ -59,6 +60,12 @@ export default function SecurityPage() {
             </FadeIn>
           ))}
         </div>
+        <p className="mt-10 max-w-3xl leading-relaxed text-muted">
+          Security controls are only half of a defensible process. Our{' '}
+          <Link href="/ai-hiring-compliance" className="font-semibold text-ink underline">AI hiring compliance</Link> guide
+          covers the other half: candidate disclosure, explainable rubric scores, logged human overrides and human
+          final decisions.
+        </p>
         <LinkButton href="/demo" className="mt-10">
           Request security walkthrough
         </LinkButton>

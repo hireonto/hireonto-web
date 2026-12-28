@@ -102,7 +102,10 @@ export default function AutomatedCandidateScreeningPage() {
       <Section eyebrow="Guardrails" title="Automation with the brakes in the right places">
         <CardGrid items={guardrails} />
         <p className="mt-8 max-w-3xl leading-relaxed text-muted">
-          Scheduling human rounds is part of the same pipeline: HireOnto integrates with Google Calendar, Google Meet
+          Those guardrails are the core of our approach to{' '}
+          <Link href="/ai-hiring-compliance" className="font-semibold text-ink underline">AI hiring compliance</Link>:
+          candidate disclosure, explainable scores, logged overrides and human final decisions. Scheduling human
+          rounds is part of the same pipeline: HireOnto integrates with Google Calendar, Google Meet
           and Microsoft Teams, and can phone shortlisted candidates to book human rounds. Explore the{' '}
           <Link href="/features" className="font-semibold text-ink underline">platform overview</Link> or the{' '}
           <Link href="/agents" className="font-semibold text-ink underline">Onric and Tovia agents</Link> in detail.
@@ -119,6 +122,9 @@ export default function AutomatedCandidateScreeningPage() {
             <strong className="text-ink">Enterprise — custom.</strong>
           </p>
           <p>
+            Running screening across client requisitions? See{' '}
+            <Link href="/solutions/rpo" className="font-semibold text-ink underline">HireOnto for RPO providers</Link>{' '}
+            and <Link href="/solutions/staffing-agencies" className="font-semibold text-ink underline">staffing agencies</Link>.
             Comparing vendors? Read the{' '}
             <Link href="/ai-interview-software-pricing" className="font-semibold text-ink underline">pricing guide</Link>{' '}
             and our comparisons with{' '}
