@@ -17,6 +17,10 @@ const core: { path: string; priority: number; freq: 'weekly' | 'monthly' | 'year
   { path: '/compare/hirevue-alternative', priority: 0.8, freq: 'monthly' },
   { path: '/compare/paradox-alternative', priority: 0.8, freq: 'monthly' },
   { path: '/compare/ribbon-alternative', priority: 0.8, freq: 'monthly' },
+  { path: '/compare/workable-alternative', priority: 0.8, freq: 'monthly' },
+  { path: '/compare/greenhouse-alternative', priority: 0.8, freq: 'monthly' },
+  { path: '/ai-interview-software', priority: 0.9, freq: 'monthly' },
+  { path: '/tools/resume-score-checker', priority: 0.8, freq: 'monthly' },
   { path: '/ai-interview-software-pricing', priority: 0.8, freq: 'monthly' },
   { path: '/ai-resume-screening-software', priority: 0.8, freq: 'monthly' },
   { path: '/automated-candidate-screening', priority: 0.8, freq: 'monthly' },
@@ -28,7 +32,7 @@ const core: { path: string; priority: number; freq: 'weekly' | 'monthly' | 'year
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = '2026-12-28'
+  const lastModified = '2026-12-29'
   const pages = [
     ...core,
     ...products.map((p) => ({ path: `/product/${p.slug}`, priority: 0.8, freq: 'monthly' as const })),

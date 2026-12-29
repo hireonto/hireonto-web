@@ -51,8 +51,11 @@ export default function BlogIndexPage() {
           </Link>{' '}
           or compare HireOnto with{' '}
           <Link href="/compare/hirevue-alternative" className="font-semibold text-ink underline">HireVue</Link>,{' '}
-          <Link href="/compare/paradox-alternative" className="font-semibold text-ink underline">Paradox</Link> and{' '}
-          <Link href="/compare/ribbon-alternative" className="font-semibold text-ink underline">Ribbon</Link>.
+          <Link href="/compare/paradox-alternative" className="font-semibold text-ink underline">Paradox</Link>,{' '}
+          <Link href="/compare/ribbon-alternative" className="font-semibold text-ink underline">Ribbon</Link>,{' '}
+          <Link href="/compare/workable-alternative" className="font-semibold text-ink underline">Workable</Link> and{' '}
+          <Link href="/compare/greenhouse-alternative" className="font-semibold text-ink underline">Greenhouse</Link> — or start with the{' '}
+          <Link href="/ai-interview-software" className="font-semibold text-ink underline">AI interview software guide</Link>.
         </p>
       </Section>
     </>

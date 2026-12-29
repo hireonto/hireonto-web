@@ -21,6 +21,117 @@ const l = (text: string, href: string): RichSegment => ({ text, href })
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'ai-phone-screening-high-volume-hiring',
+    title: 'AI Phone Screening for High-Volume Hiring: A Practical Guide',
+    metaTitle: 'AI Phone Screening for High-Volume Hiring',
+    description:
+      'How AI phone screening works for high-volume hiring: structured voice first rounds, candidate disclosure, explainable scoring and where human recruiters stay in charge.',
+    keywords: ['AI phone screening', 'AI phone screening for high-volume hiring', 'automated phone screen', 'voice AI screening'],
+    category: 'High-volume hiring',
+    datePublished: '2026-12-29',
+    dateLabel: '29 December 2026',
+    readingTime: '5 min read',
+    intro: [
+      [
+        'High-volume hiring breaks at the phone screen. Hundreds of applicants, a handful of recruiters, and a first round that is mostly the same questions asked one calendar slot at a time. Candidates wait days for a fifteen-minute call; recruiters spend their week repeating it. AI phone screening exists to remove that queue — not to remove recruiters.',
+      ],
+      [
+        'Done well, an AI phone screen gives every shortlisted candidate the same structured first round, at a time that suits them, and hands recruiters comparable evidence instead of call notes. Done badly, it is a robot interrogation with a score nobody can explain. This guide separates the two.',
+      ],
+    ],
+    sections: [
+      {
+        heading: 'What AI phone screening actually is',
+        paragraphs: [
+          [
+            'AI phone screening is a structured first-round interview conducted by voice. The candidate answers core questions derived from the job description, follow-ups adapt to what they actually say, and the evaluation scores the conversation against a rubric — role fit, communication, problem-solving — with written reasoning and a transcript behind it.',
+          ],
+          [
+            'In HireOnto, the screen starts earlier: ',
+            l('Onric screens resumes first', '/ai-resume-screening-software'),
+            ', so phone-screen time goes to candidates who already match the role. ',
+            l('Tovia, the AI voice interviewer', '/product/ai-interviews'),
+            ', then runs the round 24/7 in a self-paced window. Candidates always know they are speaking with an AI, and if a microphone is unavailable the same interview continues in chat with the same evaluation.',
+          ],
+        ],
+      },
+      {
+        heading: 'Why high-volume teams feel it first',
+        paragraphs: [
+          [
+            'Volume turns small delays into lost candidates. When applications spike — a new site, a seasonal ramp, a staffing requisition — the first team to interview qualified people usually wins them. A self-paced voice screen removes scheduling from the critical path: shortlisted candidates complete the round the same day, and recruiters review ranked reports instead of booking calls.',
+          ],
+          [
+            'Consistency matters as much as speed. The same core questions and rubric for every candidate means comparisons are fair and defensible, which is the core idea behind ',
+            l('structured AI interviews', '/blog/ai-interview-questions-structured-ai-interviews'),
+            '. For ',
+            l('staffing agencies and RPO teams', '/solutions/rpo'),
+            ', that evidence package is also what gets submitted to the client.',
+          ],
+        ],
+        bullets: [
+          'Same core questions and rubric for every candidate',
+          'Adaptive follow-ups that probe vague or inflated claims',
+          'Self-paced completion instead of calendar ping-pong',
+          'Explainable scores with transcript evidence',
+          'Human override at every stage',
+        ],
+      },
+      {
+        heading: 'Guardrails that keep it fair',
+        paragraphs: [
+          [
+            'Three rules are non-negotiable. Disclosure: candidates are told they speak with AI — an interviewer pretending to be human destroys trust. Job relevance: questions stay anchored to the role, never drifting into personal territory that proxies for protected characteristics. Explainability: every score carries reasoning a recruiter can challenge, as set out in our ',
+            l('AI hiring compliance guide', '/ai-hiring-compliance'),
+            '.',
+          ],
+          [
+            'Integrity signals need the same restraint. ',
+            l('Proctoring events', '/blog/how-ai-interview-proctoring-works'),
+            ' are context for a human reviewer, not automatic proof of cheating and never an automatic rejection.',
+          ],
+        ],
+      },
+      {
+        heading: 'What it costs, and how to evaluate it',
+        paragraphs: [
+          [
+            'Pricing models differ — per interview, per minute, per seat or quote-only — so compare at your real volume and interview length using the ',
+            l('AI interview software pricing guide', '/ai-interview-software-pricing'),
+            '. HireOnto publishes Growth at $499/month with 500 AI interview minutes and Scale at $1,499/month with 3,000 minutes, screening included. Before buying anything, ask vendors where questions come from, whether you can see the rubric, and how a recruiter overrides the outcome. The ',
+            l('AI interview software hub', '/ai-interview-software'),
+            ' collects the full checklist, or ',
+            l('book a demo', '/demo'),
+            ' and judge a screen on one of your own roles.',
+          ],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is AI phone screening?',
+        a: 'A structured first-round voice interview run by AI: core questions from the job description, adaptive follow-ups, and an explainable evaluation report for human recruiters.',
+      },
+      {
+        q: 'Do candidates know they are speaking with AI?',
+        a: 'Yes. In HireOnto, candidates are told they are speaking with an AI interviewer, complete the round in a self-paced window, and can continue in chat with the same evaluation if voice is unavailable.',
+      },
+      {
+        q: 'Does AI phone screening replace recruiters?',
+        a: 'No. It removes scheduling and repetition from the first round. Recruiters review evidence, override outcomes and make final hiring decisions.',
+      },
+      {
+        q: 'What does AI phone screening cost in HireOnto?',
+        a: 'Growth is $499/month with 500 AI interview minutes and resume screening included. Scale is $1,499/month with 3,000 minutes and unlimited jobs. Enterprise is custom.',
+      },
+    ],
+    related: [
+      { href: '/ai-interview-software', label: 'AI interview software guide', desc: 'The full cluster in one place.' },
+      { href: '/solutions/high-volume-hiring', label: 'High-volume hiring', desc: 'Same-day first rounds at scale.' },
+      { href: '/tools/resume-score-checker', label: 'Free resume score checker', desc: 'Keyword fit in your browser, no upload.' },
+    ],
+  },
+  {
     slug: 'ai-interview-questions-structured-ai-interviews',
     title: 'AI Interview Questions: How Structured AI Interviews Work',
     metaTitle: 'AI Interview Questions: How Structured AI Interviews Work',
