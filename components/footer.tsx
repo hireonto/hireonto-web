@@ -11,8 +11,8 @@ export function Footer() {
             <BrandMark />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted">{site.description}</p>
             <div className="mt-6 flex flex-wrap gap-2">
-              <LinkButton href="/demo" className="text-sm">
-                Book a demo
+              <LinkButton href="/try-free" className="text-sm">
+                Try free
               </LinkButton>
               <LinkButton href="/how-it-works" variant="outline" className="text-sm">
                 How it works

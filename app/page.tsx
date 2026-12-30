@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   ...pageMeta({
     title: 'AI Hiring Platform: Screening & Voice Interviews',
     description:
-      'HireOnto screens resumes, shortlists candidates and runs 24/7 AI voice interviews with explainable reports. Published pricing from $499/mo. Book a demo.',
+      'HireOnto screens resumes, shortlists candidates and runs 24/7 AI voice interviews with explainable reports. Published pricing from $499/mo. 3-day free trial, no credit card required.',
     path: '',
     keywords: ['AI hiring platform', 'AI interview software', 'AI resume screening', 'recruitment automation', 'AI recruiter agent'],
   }),
@@ -84,11 +84,11 @@ export default function HomePage() {
               Onric reads every resume and shortlists the best fits. Tovia interviews them by voice, 24/7. You get a ranked shortlist with explainable reports — and make the final call.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3">
-              <LinkButton href="/demo" arrow className="px-5 py-2.5 text-[15px]">
-                Book a demo
+              <LinkButton href="/try-free" arrow className="px-5 py-2.5 text-[15px]">
+                Try free for 3 days
               </LinkButton>
-              <LinkButton href="/how-it-works" variant="ghost" arrow className="px-4 py-2.5 text-[15px]">
-                See how it works
+              <LinkButton href="/demo" variant="outline" arrow className="px-4 py-2.5 text-[15px]">
+                Book a demo
               </LinkButton>
             </div>
           </Reveal>
@@ -320,10 +320,10 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[1.3fr_1fr_1fr]">
           <Reveal>
             <h2 className="text-3xl font-semibold tracking-[-0.03em] text-ink md:text-4xl">Ready to get started?</h2>
-            <p className="mt-4 max-w-md text-muted">Book a demo and see Onric and Tovia working on one of your own open roles. Or explore the platform at your own pace.</p>
+            <p className="mt-4 max-w-md text-muted">Try HireOnto free for 3 days — no credit card required — and see Onric and Tovia working on one of your own open roles. Or explore the platform at your own pace.</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <LinkButton href="/demo" arrow className="py-2.5">
-                Book a demo
+              <LinkButton href="/try-free" arrow className="py-2.5">
+                Try free for 3 days
               </LinkButton>
               <LinkButton href="/features" variant="ghost" arrow className="py-2.5">
                 Explore the platform

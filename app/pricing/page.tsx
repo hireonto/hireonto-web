@@ -48,7 +48,7 @@ export default function PricingPage() {
                     </li>
                   ))}
                 </ul>
-                <LinkButton href="/demo" className="mt-8 w-full" variant={plan.highlighted ? 'primary' : 'outline'}>
+                <LinkButton href={plan.cta === 'Talk to sales' ? '/demo' : '/try-free'} className="mt-8 w-full" variant={plan.highlighted ? 'primary' : 'outline'}>
                   {plan.cta}
                 </LinkButton>
               </motion.div>
@@ -56,7 +56,7 @@ export default function PricingPage() {
           ))}
         </div>
         <p className="mt-8 text-center text-sm text-muted">
-          All plans include tenant isolation, verified demo onboarding, and hybrid AI + manual workflows.
+          Start with a 3-day free trial — no credit card required, no sales call needed. All plans include tenant isolation and hybrid AI + manual workflows.
         </p>
       </Section>
     </>

@@ -198,18 +198,15 @@ export async function sendOtpEmail(to: string, code: string) {
 const escapeHtml = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!)
 
-export async function sendDemoLeadEmail(payload: {
-  email: string
-  name: string
-  company: string
-  message?: string
-}) {
+type LeadPayload = { email: string; name: string; company: string; message?: string }
+
+async function sendLeadEmail(kind: 'Demo' | 'Try free', heading: string, payload: LeadPayload) {
   const to = process.env.SALES_EMAIL?.trim() || site.contactEmail
   if (!to) {
     if (isProd) throw new MailConfigError(['SALES_EMAIL'])
   }
   const lines = [
-    `New verified demo request`,
+    heading,
     `Name: ${payload.name}`,
     `Company: ${payload.company}`,
     `Email: ${payload.email}`,
@@ -219,8 +216,16 @@ export async function sendDemoLeadEmail(payload: {
   await send({
     to: to || 'sales@localhost',
     replyTo: payload.email,
-    subject: `[Demo] ${payload.company} (${payload.name})`,
+    subject: `[${kind}] ${payload.company} (${payload.name})`,
     text: lines.join('\n'),
     html: lines.map((l) => `<p>${escapeHtml(l)}</p>`).join(''),
   })
+}
+
+export async function sendDemoLeadEmail(payload: LeadPayload) {
+  await sendLeadEmail('Demo', 'New verified demo request', payload)
+}
+
+export async function sendTryFreeLeadEmail(payload: LeadPayload) {
+  await sendLeadEmail('Try free', 'New free trial request (email not OTP-verified)', payload)
 }

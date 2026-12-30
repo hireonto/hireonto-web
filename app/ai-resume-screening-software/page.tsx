@@ -143,7 +143,7 @@ export default function AiResumeScreeningSoftwarePage() {
           links={[
             { href: '/automated-candidate-screening', label: 'Automated candidate screening', desc: 'Screening plus voice interviews as one automated first round.' },
             { href: '/blog/ai-voice-interviews-for-high-volume-hiring', label: 'Voice interviews at volume', desc: 'Structured first rounds when applications spike.' },
-            { href: '/demo', label: 'Book a demo', desc: 'See Onric screen resumes for one of your open roles.' },
+            { href: '/try-free', label: 'Try free for 3 days', desc: 'See Onric screen resumes for one of your open roles.' },
           ]}
         />
       </Section>

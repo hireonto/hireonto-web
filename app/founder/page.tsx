@@ -82,7 +82,7 @@ export default function FounderPage() {
           </div>
         </FadeIn>
         <div className="mt-10 flex flex-wrap gap-3">
-          <LinkButton href="/demo">Book a demo</LinkButton>
+          <LinkButton href="/try-free">Try free for 3 days</LinkButton>
           <LinkButton href="/about" variant="outline">
             About HireOnto
           </LinkButton>

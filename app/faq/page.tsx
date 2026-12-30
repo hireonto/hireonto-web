@@ -32,8 +32,8 @@ export default function FaqPage() {
             </FadeIn>
           ))}
         </dl>
-        <LinkButton href="/demo" className="mt-10">
-          Still have questions? Book a demo
+        <LinkButton href="/try-free" className="mt-10">
+          Still have questions? Try free for 3 days
         </LinkButton>
       </Section>
     </>
