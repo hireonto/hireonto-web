@@ -57,8 +57,9 @@ export default function AiInterviewSoftwarePage() {
             <Link href="/compare/hirevue-alternative" className="font-semibold text-ink underline">HireVue alternative</Link>,{' '}
             <Link href="/compare/paradox-alternative" className="font-semibold text-ink underline">Paradox alternative</Link>,{' '}
             <Link href="/compare/ribbon-alternative" className="font-semibold text-ink underline">Ribbon alternative</Link>,{' '}
-            <Link href="/compare/workable-alternative" className="font-semibold text-ink underline">Workable alternative</Link> and{' '}
-            <Link href="/compare/greenhouse-alternative" className="font-semibold text-ink underline">Greenhouse alternative</Link>.
+            <Link href="/compare/workable-alternative" className="font-semibold text-ink underline">Workable alternative</Link>,{' '}
+            <Link href="/compare/greenhouse-alternative" className="font-semibold text-ink underline">Greenhouse alternative</Link> and{' '}
+            <Link href="/compare/ashby-alternative" className="font-semibold text-ink underline">Ashby alternative</Link>.
             Each one names where the other product may still be the right choice.
           </p>
           <p>
