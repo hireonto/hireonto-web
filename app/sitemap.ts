@@ -10,6 +10,7 @@ const core: { path: string; priority: number; freq: 'weekly' | 'monthly' | 'year
   { path: '/features', priority: 0.9, freq: 'monthly' },
   { path: '/how-it-works', priority: 0.9, freq: 'monthly' },
   { path: '/pricing', priority: 0.9, freq: 'monthly' },
+  { path: '/try-free', priority: 0.9, freq: 'monthly' },
   { path: '/demo', priority: 0.8, freq: 'monthly' },
   { path: '/security', priority: 0.7, freq: 'monthly' },
   { path: '/faq', priority: 0.7, freq: 'monthly' },

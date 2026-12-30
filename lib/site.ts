@@ -48,7 +48,7 @@ export const nav = [
   { href: '/pricing', label: 'Pricing' },
   { href: '/security', label: 'Security' },
   { href: '/faq', label: 'FAQ' },
-  { href: '/demo', label: 'Book demo' },
+  { href: '/try-free', label: 'Try free' },
 ] as const
 
 export const footerLegal = [

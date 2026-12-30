@@ -54,7 +54,7 @@ export const pricingPlans = [
       'Standard proctoring',
       'Email support',
     ],
-    cta: 'Book demo',
+    cta: 'Try free for 3 days',
     highlighted: false,
   },
   {
@@ -70,7 +70,7 @@ export const pricingPlans = [
       'Calendar & call campaigns',
       'Priority support',
     ],
-    cta: 'Book demo',
+    cta: 'Try free for 3 days',
     highlighted: true,
   },
   {
@@ -96,12 +96,16 @@ export const faqItems = [
     a: 'HireOnto was founded by Shivam Sharma, who leads its product and engineering. Read more on our founder page at hireonto.com/founder.',
   },
   {
+    q: 'How does the 3-day free trial work?',
+    a: 'Sign up with your work email on the Try free page — no credit card required. We set up your trial workspace and email you the details. You get full platform access for 3 days: screen resumes with Onric and run AI voice interviews with Tovia on your own roles. After the trial, choose a plan to keep going.',
+  },
+  {
     q: 'Do you replace recruiters?',
     a: 'No. HireOnto automates repetitive screening and interview logistics. Recruiters stay in control with overrides, manual rounds, and final decisions.',
   },
   {
-    q: 'Which emails can request a demo?',
-    a: 'Only verified work emails on a company domain. Personal providers (Gmail, Outlook, Yahoo, etc.) are blocked to reduce spam and form abuse.',
+    q: 'Which emails can start a free trial or request a demo?',
+    a: 'Work emails on a company domain. Personal providers (Gmail, Outlook, Yahoo, etc.) are blocked to reduce spam and form abuse. Demo requests also verify the address with a code; the free trial form does not.',
   },
   {
     q: 'How does interview proctoring work?',

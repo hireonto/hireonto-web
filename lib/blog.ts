@@ -244,7 +244,7 @@ export const blogPosts: BlogPost[] = [
     related: [
       { href: '/product/ai-interviews', label: 'AI voice interviews', desc: 'How Tovia runs structured first rounds.' },
       { href: '/ai-hiring-compliance', label: 'AI hiring compliance', desc: 'Disclosure, explainable scores and human final decisions.' },
-      { href: '/demo', label: 'Book a demo', desc: 'See the question flow and report for your role.' },
+      { href: '/try-free', label: 'Try free for 3 days', desc: 'See the question flow and report for your role.' },
     ],
   },
   {

@@ -79,8 +79,8 @@ export default function FeaturesPage() {
             </FadeIn>
           ))}
         </div>
-        <LinkButton href="/demo" className="mt-10">
-          Book a demo
+        <LinkButton href="/try-free" className="mt-10">
+          Try free for 3 days
         </LinkButton>
       </Section>
     </>

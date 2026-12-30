@@ -82,7 +82,7 @@ export default function HowItWorksPage() {
         <div className="mx-auto mt-24 max-w-6xl px-4 sm:px-6">
           <div className="flex flex-wrap items-center justify-between gap-6 rounded-2xl bg-[#07070d] p-8 md:p-10">
             <p className="max-w-xl text-xl font-semibold text-white">Ready to see these six steps on your own roles?</p>
-            <LinkButton href="/demo">Book a demo</LinkButton>
+            <LinkButton href="/try-free">Try free for 3 days</LinkButton>
           </div>
         </div>
       </section>

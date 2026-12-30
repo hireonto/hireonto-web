@@ -89,8 +89,8 @@ export function Header() {
           <LinkButton href={site.loginUrl} newTab variant="ghost" className="text-sm">
             Sign in
           </LinkButton>
-          <LinkButton href="/demo" className="text-sm">
-            Book a demo
+          <LinkButton href="/try-free" className="text-sm">
+            Try free
           </LinkButton>
         </div>
         <button
@@ -139,8 +139,8 @@ export function Header() {
             <LinkButton href={site.loginUrl} newTab variant="outline" className="w-full">
               Sign in
             </LinkButton>
-            <LinkButton href="/demo" className="w-full">
-              Book a demo
+            <LinkButton href="/try-free" className="w-full">
+              Try free
             </LinkButton>
           </div>
         </div>

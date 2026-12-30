@@ -171,7 +171,7 @@ export default function HireVueAlternativePage() {
           ))}
         </dl>
         <div className="mt-10 flex flex-wrap gap-3">
-          <LinkButton href="/demo">Book a demo</LinkButton>
+          <LinkButton href="/try-free">Try free for 3 days</LinkButton>
           <LinkButton href="/pricing" variant="outline">Compare plans</LinkButton>
         </div>
       </Section>

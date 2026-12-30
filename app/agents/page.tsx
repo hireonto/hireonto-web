@@ -42,7 +42,7 @@ export default function AgentsPage() {
             Two AI agents that run the busy half of hiring — screening, interviewing, scheduling and follow-ups — and hand your team the evidence to decide.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <LinkButton href="/demo" className="px-6 py-3 text-[15px]">
+            <LinkButton href="/try-free" className="px-6 py-3 text-[15px]">
               Put them to work
             </LinkButton>
             <LinkButton href="#together" variant="outline" className="px-6 py-3 text-[15px]">
@@ -151,8 +151,8 @@ export default function AgentsPage() {
               <AgentBot agent="tovia" className="size-20" />
               <p className="ml-3 max-w-md text-xl font-semibold text-white">Let Onric and Tovia take your next open role.</p>
             </div>
-            <LinkButton href="/demo" variant="outline">
-              Book a demo
+            <LinkButton href="/try-free" variant="outline">
+              Try free for 3 days
             </LinkButton>
           </div>
         </div>

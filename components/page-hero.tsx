@@ -55,8 +55,8 @@ export function PageHero({
         <h1 className="mt-5 max-w-4xl text-4xl leading-[1.08] font-semibold tracking-[-0.04em] text-ink md:text-6xl">{title}</h1>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted md:text-xl">{description}</p>
         <div className="mt-8 flex flex-wrap gap-3">
-          <LinkButton href="/demo" className="px-5 py-3">
-            Book a demo
+          <LinkButton href="/try-free" className="px-5 py-3">
+            Try free for 3 days
           </LinkButton>
           <LinkButton href="/pricing" variant="outline" className="px-5 py-3">
             See plans & pricing

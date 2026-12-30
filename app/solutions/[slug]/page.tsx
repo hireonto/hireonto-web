@@ -157,7 +157,7 @@ async function SolutionPageContent({ params }: { params: Promise<{ slug: string 
           </div>
           <div className="mt-16 flex flex-wrap items-center justify-between gap-6 rounded-2xl bg-[#07070d] p-8 md:p-10">
             <p className="max-w-xl text-xl font-semibold text-white">See HireOnto on your {s.name.toLowerCase()} roles.</p>
-            <LinkButton href="/demo">Book a demo</LinkButton>
+            <LinkButton href="/try-free">Try free for 3 days</LinkButton>
           </div>
         </div>
       </section>
