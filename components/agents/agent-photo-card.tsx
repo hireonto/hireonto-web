@@ -1,7 +1,5 @@
-import { existsSync } from 'node:fs'
-import path from 'node:path'
 import Image from 'next/image'
-import { AgentBot, type AgentName } from './agent-bot'
+import type { AgentName } from './agent-bot'
 
 const META: Record<AgentName, { name: string; role: string; dot: string; glow: string }> = {
   onric: { name: 'Onric', role: 'AI hiring agent', dot: 'bg-sky-400', glow: 'bg-[radial-gradient(55%_55%_at_45%_45%,rgba(129,140,248,0.75),transparent),radial-gradient(45%_50%_at_70%_60%,rgba(56,189,248,0.55),transparent)]' },
@@ -15,9 +13,8 @@ const META: Record<AgentName, { name: string; role: string; dot: string; glow: s
  */
 export function AgentPhotoCard({ agent, className, priority }: { agent: AgentName; className?: string; priority?: boolean }) {
   const m = META[agent]
-  const photo = ['webp', 'jpg', 'png']
-    .map((ext) => `/brand/agents/${agent}.${ext}`)
-    .find((p) => existsSync(path.join(process.cwd(), 'public', p)))
+  // Premium portrait (WebP embedded in SVG so it ships as a text asset).
+  const photo = `/brand/agents/${agent}-portrait.svg`
 
   return (
     <div className={`relative ${className ?? ''}`}>
@@ -30,11 +27,7 @@ export function AgentPhotoCard({ agent, className, priority }: { agent: AgentNam
         </div>
         <div className="relative isolate aspect-[4/5] w-full overflow-hidden rounded-[16px] bg-[linear-gradient(180deg,#e6dcfb,#cfc0f2)]">
           <div className={`absolute inset-0 -z-10 opacity-70 blur-2xl ${m.glow}`} aria-hidden />
-          {photo ? (
-            <Image src={photo} alt={`${m.name}, HireOnto ${m.role}`} fill priority={priority} sizes="(min-width: 1024px) 420px, 80vw" className="object-cover object-top" />
-          ) : (
-            <AgentBot agent={agent} className="absolute -left-[14%] bottom-[-4%] w-[128%] max-w-none" />
-          )}
+          <Image src={photo} alt={`${m.name}, HireOnto ${m.role}`} fill priority={priority} sizes="(min-width: 1024px) 420px, 80vw" className="object-cover object-top" />
           <div className="absolute inset-x-3 bottom-3 flex items-center gap-3 rounded-full bg-[#1b1530]/55 px-4 py-2.5 text-white ring-1 ring-white/25 backdrop-blur-md">
             <span className="relative flex size-2.5">
               <span className={`absolute inline-flex size-full animate-ping rounded-full opacity-60 ${m.dot}`} />

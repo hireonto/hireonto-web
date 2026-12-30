@@ -183,8 +183,8 @@ export default function HomePage() {
               >
                 <h3 className="max-w-[15rem] text-[17px] leading-snug font-semibold">Put two AI agents on your hiring team</h3>
                 <div className="flex items-end justify-center gap-3">
-                  <Image src="/brand/agents/onric.webp" alt="Onric, HireOnto AI hiring agent" width={112} height={112} sizes="112px" className="size-28 rounded-2xl object-cover object-top ring-2 ring-white/40 transition duration-300 group-hover:-rotate-2" />
-                  <Image src="/brand/agents/tovia.webp" alt="Tovia, HireOnto AI interviewer" width={112} height={112} sizes="112px" className="size-28 rounded-2xl object-cover object-top ring-2 ring-white/40 transition duration-300 group-hover:rotate-2" />
+                  <Image src="/brand/agents/onric-portrait.svg" alt="Onric, HireOnto AI hiring agent" width={112} height={112} sizes="112px" className="size-28 rounded-2xl object-cover object-top ring-2 ring-white/40 transition duration-300 group-hover:-rotate-2" />
+                  <Image src="/brand/agents/tovia-portrait.svg" alt="Tovia, HireOnto AI interviewer" width={112} height={112} sizes="112px" className="size-28 rounded-2xl object-cover object-top ring-2 ring-white/40 transition duration-300 group-hover:rotate-2" />
                 </div>
                 <span className="text-sm font-semibold">Meet Onric &amp; Tovia →</span>
               </Link>

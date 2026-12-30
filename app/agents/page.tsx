@@ -71,7 +71,7 @@ export default function AgentsPage() {
             <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16">
               <FadeIn className={flip ? 'lg:order-2' : ''}>
                 <div className="flex items-center gap-4">
-                  <Image src={`/brand/agents/${a.id}.webp`} alt={`${a.name}, HireOnto ${a.role}`} width={80} height={80} sizes="80px" className="size-20 rounded-2xl object-cover object-top ring-1 ring-black/10" />
+                  <Image src={`/brand/agents/${a.id}-portrait.svg`} alt={`${a.name}, HireOnto ${a.role}`} width={80} height={80} sizes="80px" className="size-20 rounded-2xl object-cover object-top ring-1 ring-black/10" />
                   <div>
                     <h2 className={`text-3xl font-semibold tracking-[-0.03em] md:text-4xl ${isT ? 'text-white' : 'text-ink'}`}>{a.name}</h2>
                     <p className={`font-mono text-xs tracking-[0.14em] uppercase ${isT ? 'text-[#c084fc]' : 'text-[#2563eb]'}`}>{a.role}</p>
@@ -149,8 +149,8 @@ export default function AgentsPage() {
         <div className="mx-auto mt-16 max-w-6xl px-4 sm:px-6">
           <div className="flex flex-wrap items-center justify-between gap-6 overflow-hidden rounded-3xl bg-[#07070d] p-8 md:p-10">
             <div className="flex items-center gap-2">
-              <Image src="/brand/agents/onric.webp" alt="Onric, HireOnto AI hiring agent" width={80} height={80} sizes="80px" className="size-20 rounded-2xl object-cover object-top ring-2 ring-white/30" />
-              <Image src="/brand/agents/tovia.webp" alt="Tovia, HireOnto AI interviewer" width={80} height={80} sizes="80px" className="size-20 rounded-2xl object-cover object-top ring-2 ring-white/30" />
+              <Image src="/brand/agents/onric-portrait.svg" alt="Onric, HireOnto AI hiring agent" width={80} height={80} sizes="80px" className="size-20 rounded-2xl object-cover object-top ring-2 ring-white/30" />
+              <Image src="/brand/agents/tovia-portrait.svg" alt="Tovia, HireOnto AI interviewer" width={80} height={80} sizes="80px" className="size-20 rounded-2xl object-cover object-top ring-2 ring-white/30" />
               <p className="ml-3 max-w-md text-xl font-semibold text-white">Let Onric and Tovia take your next open role.</p>
             </div>
             <LinkButton href="/try-free" variant="outline">
