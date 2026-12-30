@@ -56,6 +56,7 @@ export const footerLegal = [
   { href: '/terms', label: 'Terms' },
   { href: '/cookies', label: 'Cookies' },
   { href: '/about', label: 'About' },
+  { href: '/founder', label: 'Founder' },
 ] as const
 
 

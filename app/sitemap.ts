@@ -14,6 +14,7 @@ const core: { path: string; priority: number; freq: 'weekly' | 'monthly' | 'year
   { path: '/security', priority: 0.7, freq: 'monthly' },
   { path: '/faq', priority: 0.7, freq: 'monthly' },
   { path: '/about', priority: 0.6, freq: 'monthly' },
+  { path: '/founder', priority: 0.7, freq: 'monthly' },
   { path: '/compare/hirevue-alternative', priority: 0.8, freq: 'monthly' },
   { path: '/compare/paradox-alternative', priority: 0.8, freq: 'monthly' },
   { path: '/compare/ribbon-alternative', priority: 0.8, freq: 'monthly' },

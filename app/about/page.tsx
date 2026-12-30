@@ -48,8 +48,11 @@ export default function AboutPage() {
               interviewer that runs live voice interviews — while human recruiters keep the final hiring decision.
             </p>
             <p>
-              Shivam is based in India and leads HireOnto&apos;s product and engineering. For partnerships, pilots, or
-              press, reach him at{' '}
+              Shivam is based in India and leads HireOnto&apos;s product and engineering. Read more on the{' '}
+              <a href="/founder" className="font-medium text-ink underline underline-offset-4">
+                founder page
+              </a>
+              . For partnerships, pilots, or press, reach him at{' '}
               <a href="mailto:shivam@hireonto.com" className="font-medium text-ink underline underline-offset-4">
                 shivam@hireonto.com
               </a>

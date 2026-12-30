@@ -4,7 +4,8 @@ import { useState, useSyncExternalStore } from 'react'
 import Script from 'next/script'
 
 const CONSENT_KEY = 'hireonto-analytics-consent'
-const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
+// Measurement IDs are public identifiers, not secrets. Env var can override.
+const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ?? 'G-BY0Y4ZYN2Y'
 
 type Consent = 'accepted' | 'declined' | null
 
@@ -23,7 +24,7 @@ function subscribe() {
 
 /**
  * Google Analytics 4, gated twice:
- * 1. NEXT_PUBLIC_GA_MEASUREMENT_ID must be set (Vercel env), and
+ * 1. a measurement ID is configured (code default, env override), and
  * 2. the visitor must accept the cookie banner.
  * Vercel Web Analytics (cookieless, aggregate) is loaded separately in the
  * root layout and does not depend on this consent.

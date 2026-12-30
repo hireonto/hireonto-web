@@ -92,6 +92,10 @@ export const pricingPlans = [
 
 export const faqItems = [
   {
+    q: 'Who is the founder of HireOnto?',
+    a: 'HireOnto was founded by Shivam Sharma, who leads its product and engineering. Read more on our founder page at hireonto.com/founder.',
+  },
+  {
     q: 'Do you replace recruiters?',
     a: 'No. HireOnto automates repetitive screening and interview logistics. Recruiters stay in control with overrides, manual rounds, and final decisions.',
   },
