@@ -5,6 +5,9 @@ import { Header } from '@/components/header'
 import { PageBackdrop } from '@/components/page-backdrop'
 import { OrganizationJsonLd } from '@/components/json-ld'
 import { site } from '@/lib/site'
+import { AnalyticsConsent } from '@/components/analytics-consent'
+import { Analytics } from '@vercel/analytics/next'
+import { SpeedInsights } from '@vercel/speed-insights/next'
 import './globals.css'
 
 const geistSans = Geist({
@@ -46,6 +49,9 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <Analytics />
+        <SpeedInsights />
+        <AnalyticsConsent />
       </body>
     </html>
   )

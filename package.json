@@ -10,6 +10,8 @@
     "check:mail": "node --env-file=.env.local scripts/check-mail.mjs"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "@vercel/speed-insights": "^2.1.1",
     "framer-motion": "^14.9.0",
     "lucide-react": "^1.66.0",
     "next": "16.4.3",
