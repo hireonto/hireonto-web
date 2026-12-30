@@ -3,14 +3,50 @@ import { site } from '@/lib/site'
 export function OrganizationJsonLd() {
   const data = {
     '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: site.name,
-    url: site.url,
-    logo: `${site.url}/brand/logo.svg`,
-    description: site.description,
-    founder: { '@type': 'Person', name: 'Shivam Sharma' },
-    email: 'shivam@hireonto.com',
-    sameAs: [],
+    '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': `${site.url}/#organization`,
+        name: site.name,
+        alternateName: ['hireonto', 'Hire Onto'],
+        url: site.url,
+        logo: `${site.url}/brand/logo.svg`,
+        image: `${site.url}/brand/logo.svg`,
+        description: site.description,
+        slogan: site.tagline,
+        brand: { '@type': 'Brand', name: site.name },
+        foundingLocation: { '@type': 'Country', name: 'India' },
+        address: { '@type': 'PostalAddress', addressCountry: 'IN' },
+        areaServed: { '@type': 'Country', name: 'United States' },
+        knowsAbout: ['AI hiring', 'Resume screening', 'AI voice interviews', 'Candidate assessment'],
+        founder: {
+          '@type': 'Person',
+          '@id': `${site.url}/founder#shivam-sharma`,
+          name: 'Shivam Sharma',
+          jobTitle: 'Founder',
+          url: `${site.url}/founder`,
+          email: 'shivam@hireonto.com',
+          worksFor: { '@id': `${site.url}/#organization` },
+        },
+        email: 'shivam@hireonto.com',
+        contactPoint: {
+          '@type': 'ContactPoint',
+          email: 'shivam@hireonto.com',
+          contactType: 'sales',
+          areaServed: 'US',
+          availableLanguage: 'English',
+        },
+      },
+      {
+        '@type': 'WebSite',
+        '@id': `${site.url}/#website`,
+        name: site.name,
+        alternateName: ['hireonto', 'Hire Onto'],
+        url: site.url,
+        inLanguage: 'en-US',
+        publisher: { '@id': `${site.url}/#organization` },
+      },
+    ],
   }
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
 }
@@ -19,10 +55,21 @@ export function SoftwareJsonLd() {
   const data = {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
+    '@id': `${site.url}/#software`,
     name: site.name,
+    alternateName: ['hireonto', 'Hire Onto'],
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web',
     url: site.url,
+    provider: { '@id': `${site.url}/#organization` },
+    featureList: [
+      'AI resume screening with explainable fit scores (Onric)',
+      'AI voice interviews, 24/7 (Tovia)',
+      'Coding rounds',
+      'Proctoring and integrity checks',
+      'Explainable candidate evaluation reports',
+      'Interview scheduling',
+    ],
     offers: [
       {
         '@type': 'Offer',
@@ -86,8 +133,15 @@ export function ArticleJsonLd({
     mainEntityOfPage: `${site.url}${path}`,
     datePublished,
     dateModified: datePublished,
-    author: { '@type': 'Person', name: 'Shivam Sharma', jobTitle: 'Founder', worksFor: { '@type': 'Organization', name: site.name } },
-    publisher: { '@type': 'Organization', name: site.name, url: site.url },
+    author: {
+      '@type': 'Person',
+      '@id': `${site.url}/founder#shivam-sharma`,
+      name: 'Shivam Sharma',
+      jobTitle: 'Founder',
+      url: `${site.url}/founder`,
+      worksFor: { '@id': `${site.url}/#organization` },
+    },
+    publisher: { '@id': `${site.url}/#organization` },
   }
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
 }
