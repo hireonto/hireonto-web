@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { ArrowRight, UserRound } from 'lucide-react'
+import Image from 'next/image'
 import Link from 'next/link'
 import { AgentBot } from '@/components/agents/agent-bot'
 import { AgentPhotoCard } from '@/components/agents/agent-photo-card'
@@ -39,16 +40,17 @@ export default function AgentsPage() {
             Meet <span className="text-[#2563eb]">Onric</span> &amp; <span className="text-[#9333ea]">Tovia</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-            Two AI agents that run the busy half of hiring — screening, interviewing, scheduling and follow-ups — and hand your team the evidence to decide.
+            Onric turns a pile of resumes into a ranked shortlist. Tovia interviews the best fits by voice, 24/7. You get the evidence — and make the final call.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <LinkButton href="/try-free" className="px-6 py-3 text-[15px]">
-              Put them to work
+              Try free for 3 days
             </LinkButton>
             <LinkButton href="#together" variant="outline" className="px-6 py-3 text-[15px]">
               How they work together
             </LinkButton>
           </div>
+          <p className="mt-3 text-sm font-medium text-muted">3-day free trial · No credit card required</p>
           <div className="mx-auto mt-12 grid max-w-3xl grid-cols-2 gap-4 sm:gap-8">
             {agents.map((a, i) => (
               <a key={a.id} href={`#${a.id}`} className={`group block transition duration-300 hover:-translate-y-1 ${i === 1 ? 'sm:mt-12' : ''}`}>
@@ -69,7 +71,7 @@ export default function AgentsPage() {
             <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16">
               <FadeIn className={flip ? 'lg:order-2' : ''}>
                 <div className="flex items-center gap-4">
-                  <AgentBot agent={a.id} className="h-20 w-20" />
+                  <Image src={`/brand/agents/${a.id}-portrait.svg`} alt={`${a.name}, HireOnto ${a.role}`} width={80} height={80} sizes="80px" className="size-20 rounded-2xl object-cover object-top ring-1 ring-black/10" />
                   <div>
                     <h2 className={`text-3xl font-semibold tracking-[-0.03em] md:text-4xl ${isT ? 'text-white' : 'text-ink'}`}>{a.name}</h2>
                     <p className={`font-mono text-xs tracking-[0.14em] uppercase ${isT ? 'text-[#c084fc]' : 'text-[#2563eb]'}`}>{a.role}</p>
@@ -147,8 +149,8 @@ export default function AgentsPage() {
         <div className="mx-auto mt-16 max-w-6xl px-4 sm:px-6">
           <div className="flex flex-wrap items-center justify-between gap-6 overflow-hidden rounded-3xl bg-[#07070d] p-8 md:p-10">
             <div className="flex items-center gap-2">
-              <AgentBot agent="onric" className="size-20" />
-              <AgentBot agent="tovia" className="size-20" />
+              <Image src="/brand/agents/onric-portrait.svg" alt="Onric, HireOnto AI hiring agent" width={80} height={80} sizes="80px" className="size-20 rounded-2xl object-cover object-top ring-2 ring-white/30" />
+              <Image src="/brand/agents/tovia-portrait.svg" alt="Tovia, HireOnto AI interviewer" width={80} height={80} sizes="80px" className="size-20 rounded-2xl object-cover object-top ring-2 ring-white/30" />
               <p className="ml-3 max-w-md text-xl font-semibold text-white">Let Onric and Tovia take your next open role.</p>
             </div>
             <LinkButton href="/try-free" variant="outline">

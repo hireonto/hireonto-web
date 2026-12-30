@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 import { ArrowUpRight, Laptop, ShieldCheck, Tag, UserCheck, Users } from 'lucide-react'
+import Image from 'next/image'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
-import { AgentBot } from '@/components/agents/agent-bot'
 import { AgentPhotoCard } from '@/components/agents/agent-photo-card'
 import { HeroVideo } from '@/components/home/hero-video'
 import { TourVideoButton } from '@/components/product-tour'
@@ -78,10 +78,10 @@ export default function HomePage() {
               <ArrowUpRight className="size-3.5" />
             </Link>
             <h1 className="mt-7 text-[2.6rem] leading-[1.04] font-bold tracking-[-0.04em] text-ink sm:text-[3.4rem] lg:text-[4rem]">
-              AI hiring agents that screen, interview and shortlist for you.
+              Wake up to a ranked shortlist — already interviewed.
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink/70 md:text-xl">
-              Onric reads every resume and shortlists the best fits. Tovia interviews them by voice, 24/7. You get a ranked shortlist with explainable reports — and make the final call.
+              Onric screens every resume and ranks the best fits. Tovia interviews them by voice, 24/7 — even overnight. You open one explainable report per candidate and make the final call. No screening pile, no scheduling ping-pong.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3">
               <LinkButton href="/try-free" arrow className="px-5 py-2.5 text-[15px]">
@@ -91,6 +91,7 @@ export default function HomePage() {
                 Book a demo
               </LinkButton>
             </div>
+            <p className="mt-3 text-sm font-medium text-ink/60">3-day free trial · No credit card required</p>
           </Reveal>
           <div className="relative mx-auto h-[440px] w-full max-w-[520px] sm:h-[480px]">
             <Reveal from="right" className="absolute top-0 right-0 w-[78%]">
@@ -100,6 +101,26 @@ export default function HomePage() {
               <EvalWidget />
             </Reveal>
           </div>
+        </div>
+      </section>
+
+
+      {/* ───────── Result strip ───────── */}
+      <section aria-label="What you get" className="border-t border-stripe-border bg-white">
+        <div className="mx-auto grid max-w-7xl gap-4 px-4 py-10 sm:grid-cols-2 sm:px-6 lg:grid-cols-4">
+          {[
+            { big: '500 resumes → ranked shortlist', small: 'Every applicant scored 0–100 against your JD, with written reasoning. (Illustrative volume.)' },
+            { big: 'Interviews done overnight', small: 'Tovia runs structured voice interviews 24/7, on the candidate’s schedule — not yours.' },
+            { big: 'One report per candidate', small: 'Transcript, rubric scores, strengths and concerns — evidence your team can defend.' },
+            { big: 'You make the final call', small: 'AI does the legwork. Recruiters shortlist, override and decide — always.' },
+          ].map((c, i) => (
+            <Reveal key={c.big} delay={i * 0.06}>
+              <div className="h-full rounded-2xl bg-[linear-gradient(160deg,#eef2ff,#fdf4ff)] p-5 ring-1 ring-indigo-100 transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_48px_-24px_rgba(99,91,255,0.45)]">
+                <p className="text-[17px] leading-snug font-semibold text-ink">{c.big}</p>
+                <p className="mt-2 text-sm leading-relaxed text-muted">{c.small}</p>
+              </div>
+            </Reveal>
+          ))}
         </div>
       </section>
 
@@ -161,12 +182,53 @@ export default function HomePage() {
                 className="group relative flex h-full min-h-[340px] flex-col justify-between overflow-hidden rounded-2xl bg-[linear-gradient(140deg,#2563eb,#6d28d9_55%,#c026d3)] p-6 text-white transition hover:-translate-y-1"
               >
                 <h3 className="max-w-[15rem] text-[17px] leading-snug font-semibold">Put two AI agents on your hiring team</h3>
-                <div className="flex items-end justify-center gap-2">
-                  <AgentBot agent="onric" className="size-28" />
-                  <AgentBot agent="tovia" className="size-28" />
+                <div className="flex items-end justify-center gap-3">
+                  <Image src="/brand/agents/onric-portrait.svg" alt="Onric, HireOnto AI hiring agent" width={112} height={112} sizes="112px" className="size-28 rounded-2xl object-cover object-top ring-2 ring-white/40 transition duration-300 group-hover:-rotate-2" />
+                  <Image src="/brand/agents/tovia-portrait.svg" alt="Tovia, HireOnto AI interviewer" width={112} height={112} sizes="112px" className="size-28 rounded-2xl object-cover object-top ring-2 ring-white/40 transition duration-300 group-hover:rotate-2" />
                 </div>
                 <span className="text-sm font-semibold">Meet Onric &amp; Tovia →</span>
               </Link>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+
+      {/* ───────── Before / after ───────── */}
+      <section className="px-4 pb-24 sm:px-6 md:pb-32">
+        <div className="mx-auto max-w-7xl">
+          <Reveal>
+            <SectionTitle strong="Same role. Very different Monday morning." rest="What changes when Onric and Tovia run the busy half of hiring." />
+          </Reveal>
+          <div className="mt-12 grid gap-4 md:grid-cols-2">
+            <Reveal>
+              <div className="h-full rounded-3xl bg-stripe-surface p-7 ring-1 ring-stripe-border md:p-9">
+                <p className="font-mono text-xs tracking-[0.16em] text-muted uppercase">Without HireOnto</p>
+                <ul className="mt-6 space-y-4 text-[15px] leading-relaxed text-ink/70">
+                  <li>✕ &nbsp;Hundreds of resumes opened one by one, best fits buried in the pile</li>
+                  <li>✕ &nbsp;Scheduling ping-pong for every first-round call</li>
+                  <li>✕ &nbsp;Good candidates gone before your team even replies</li>
+                  <li>✕ &nbsp;Interview notes that depend on who happened to take the call</li>
+                </ul>
+              </div>
+            </Reveal>
+            <Reveal delay={0.08}>
+              <div className="relative h-full overflow-hidden rounded-3xl bg-[linear-gradient(140deg,#1e1b4b,#4c1d95_60%,#155e75)] p-7 text-white md:p-9">
+                <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(50%_60%_at_85%_10%,rgba(34,211,238,0.35),transparent)]" aria-hidden />
+                <div className="relative">
+                  <p className="font-mono text-xs tracking-[0.16em] text-cyan-200 uppercase">With HireOnto</p>
+                  <ul className="mt-6 space-y-4 text-[15px] leading-relaxed text-white/90">
+                    <li>✓ &nbsp;A ranked shortlist waiting for you, every score explained</li>
+                    <li>✓ &nbsp;First-round interviews already done — overnight, 24/7</li>
+                    <li>✓ &nbsp;Candidates answered in hours, not weeks</li>
+                    <li>✓ &nbsp;One comparable report per candidate; your team decides</li>
+                  </ul>
+                  <LinkButton href="/try-free" arrow className="mt-8 py-2.5">
+                    Try free for 3 days
+                  </LinkButton>
+                  <p className="mt-3 text-sm text-white/70">3-day free trial · No credit card required</p>
+                </div>
+              </div>
             </Reveal>
           </div>
         </div>
