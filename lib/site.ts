@@ -91,6 +91,7 @@ export const menus = [
       { href: '/compare/workable-alternative', label: 'Workable alternative', desc: 'ATS-first vs screening-first' },
       { href: '/compare/greenhouse-alternative', label: 'Greenhouse alternative', desc: 'Published pricing, compared' },
       { href: '/compare/ashby-alternative', label: 'Ashby alternative', desc: 'All-in-one ATS vs screening-first' },
+      { href: '/compare/lever-alternative', label: 'Lever alternative', desc: 'ATS plus CRM vs screening-first' },
       { href: '/security', label: 'Security', desc: 'Tenant isolation, audit logs, retention' },
       { href: '/faq', label: 'FAQ', desc: 'Answers to common questions' },
       { href: '/about', label: 'About', desc: 'Why we built HireOnto' },

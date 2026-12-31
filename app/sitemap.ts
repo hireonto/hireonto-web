@@ -22,6 +22,7 @@ const core: { path: string; priority: number; freq: 'weekly' | 'monthly' | 'year
   { path: '/compare/workable-alternative', priority: 0.8, freq: 'monthly' },
   { path: '/compare/greenhouse-alternative', priority: 0.8, freq: 'monthly' },
   { path: '/compare/ashby-alternative', priority: 0.8, freq: 'monthly' },
+  { path: '/compare/lever-alternative', priority: 0.8, freq: 'monthly' },
   { path: '/ai-interview-software', priority: 0.9, freq: 'monthly' },
   { path: '/tools/resume-score-checker', priority: 0.8, freq: 'monthly' },
   { path: '/ai-interview-software-pricing', priority: 0.8, freq: 'monthly' },
@@ -35,7 +36,7 @@ const core: { path: string; priority: number; freq: 'weekly' | 'monthly' | 'year
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = '2026-12-30'
+  const lastModified = '2026-12-31'
   const pages = [
     ...core,
     ...products.map((p) => ({ path: `/product/${p.slug}`, priority: 0.8, freq: 'monthly' as const })),

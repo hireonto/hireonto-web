@@ -21,6 +21,119 @@ const l = (text: string, href: string): RichSegment => ({ text, href })
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'how-to-reduce-time-to-hire-with-ai-screening',
+    title: 'How to Reduce Time-to-Hire with AI Screening',
+    metaTitle: 'How to Reduce Time-to-Hire with AI Screening',
+    description:
+      'Where time-to-hire actually leaks — resume queues, scheduling and slow first rounds — and how AI screening plus 24/7 voice interviews compress each stage without removing human decisions.',
+    keywords: ['reduce time-to-hire', 'time to hire AI screening', 'faster hiring process', 'AI screening time to hire'],
+    category: 'Hiring operations',
+    datePublished: '2026-12-31',
+    dateLabel: '31 December 2026',
+    readingTime: '5 min read',
+    intro: [
+      [
+        'Time-to-hire rarely leaks at the offer stage. It leaks in the quiet days before anyone talks to the candidate: applications sitting unread, shortlists waiting for a recruiter with a free hour, first rounds waiting for two calendars to agree. By the time a strong candidate hears from you, a faster team may already be interviewing them.',
+      ],
+      [
+        'AI screening attacks exactly those quiet days. This guide maps where the time goes, what automation can honestly compress, and what must stay human so speed does not become sloppiness.',
+      ],
+    ],
+    sections: [
+      {
+        heading: 'Where the days actually go',
+        paragraphs: [
+          [
+            'Break a typical funnel into stages and the pattern is consistent. Resume review waits on recruiter capacity, so a spike in applications becomes a queue. Scheduling a first round adds calendar ping-pong across time zones. The first round itself repeats the same questions, and its notes are hard to compare, so hiring managers ask for another round of screening before deciding.',
+          ],
+          [
+            'None of those stages needs a human to be slow — they need a human to be careful. The opportunity is to move the repetitive parts to software and reserve recruiter judgment for the decisions that matter, which is the model behind ',
+            l('automated candidate screening', '/automated-candidate-screening'),
+            '.',
+          ],
+        ],
+        bullets: [
+          'Unread applications queueing behind recruiter capacity',
+          'Calendar ping-pong to schedule a 15-minute first round',
+          'Repeated first-round questions with incomparable notes',
+          'Hiring managers re-screening because evidence is thin',
+        ],
+      },
+      {
+        heading: 'Compress stage one: same-day screening',
+        paragraphs: [
+          [
+            'When every application is screened the day it arrives, the queue disappears. ',
+            l('Onric, the AI hiring agent', '/ai-resume-screening-software'),
+            ', parses each resume, scores fit against the role with written reasoning, shortlists the strongest matches and flags duplicates — so recruiters start from a ranked, explained list instead of a pile.',
+          ],
+          [
+            'Explainability is what makes the speed usable. A score a recruiter can interrogate gets trusted; a black-box rank gets re-checked by hand, and the time saving evaporates. If you want to see the difference between keyword matching and fit reasoning, try the free ',
+            l('resume score checker', '/tools/resume-score-checker'),
+            ' on one of your own job descriptions.',
+          ],
+        ],
+      },
+      {
+        heading: 'Compress stage two: interviews without calendars',
+        paragraphs: [
+          [
+            'The first round is where scheduling costs the most days. A self-paced ',
+            l('AI voice interview', '/product/ai-interviews'),
+            ' removes the calendar entirely: shortlisted candidates complete a structured round when it suits them — evenings, weekends, another time zone — and recruiters review comparable reports the next morning. Tovia asks the same core questions of everyone, follows up adaptively, and always discloses that she is an AI.',
+          ],
+          [
+            'For high-volume roles this is the single biggest lever, which is why ',
+            l('AI phone screening for high-volume hiring', '/blog/ai-phone-screening-high-volume-hiring'),
+            ' has its own guide. The principle is identical at any volume: the first round should wait on the candidate, not on your calendar.',
+          ],
+        ],
+      },
+      {
+        heading: 'Keep the speed honest',
+        paragraphs: [
+          [
+            'Faster is only better if quality and fairness hold. Three guardrails matter: candidates know they are speaking with AI, questions stay anchored to the job, and every score carries reasoning a human can override — the approach set out in our ',
+            l('AI hiring compliance guide', '/ai-hiring-compliance'),
+            '. Integrity signals from ',
+            l('proctoring', '/blog/how-ai-interview-proctoring-works'),
+            ' are context for reviewers, never automatic rejections.',
+          ],
+          [
+            'Measure the change stage by stage — application to shortlist, shortlist to first round, first round to hiring-manager review — rather than trusting a single time-to-hire number. If you want to test the compression on a real role, ',
+            l('try HireOnto free for 3 days', '/try-free'),
+            ' or read the ',
+            l('AI interview software guide', '/ai-interview-software'),
+            ' before comparing vendors.',
+          ],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How does AI screening reduce time-to-hire?',
+        a: 'It compresses the two slowest early stages: every application is screened and shortlisted the day it arrives instead of queueing for recruiter time, and the first interview round runs self-paced 24/7 instead of waiting on calendars.',
+      },
+      {
+        q: 'Does faster screening mean lower quality?',
+        a: 'Not if scores are explainable. Written reasoning behind each fit score and interview evaluation lets recruiters challenge the AI, override it, and keep final hiring decisions human.',
+      },
+      {
+        q: 'Which roles benefit most?',
+        a: 'Roles with application volume — high-volume, campus, staffing and RPO hiring — feel it first, but any team losing candidates to slow first rounds gains from same-day screening and calendar-free interviews.',
+      },
+      {
+        q: 'What does it cost in HireOnto?',
+        a: 'Growth is $499/month with resume screening, 500 AI interview minutes and standard proctoring included. Scale is $1,499/month. A 3-day free trial needs no credit card.',
+      },
+    ],
+    related: [
+      { href: '/try-free', label: 'Try free for 3 days', desc: 'Run screening and voice interviews on your own role.' },
+      { href: '/compare/lever-alternative', label: 'Lever alternative', desc: 'ATS plus CRM vs screening-first, compared.' },
+      { href: '/ai-interview-software', label: 'AI interview software guide', desc: 'The full cluster in one place.' },
+    ],
+  },
+  {
     slug: 'ai-phone-screening-high-volume-hiring',
     title: 'AI Phone Screening for High-Volume Hiring: A Practical Guide',
     metaTitle: 'AI Phone Screening for High-Volume Hiring',
